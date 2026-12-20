@@ -1,0 +1,106 @@
+{
+  "workspace_id": "wld_001",
+  "name": {
+    "tr": "MIG/MAG manuel kaynak istasyonu",
+    "en": "Manual MIG/MAG welding station"
+  },
+  "workspace_type": "welding",
+  "production_type": "mig_mag_welding",
+  "revision": "1",
+  "description": {
+    "tr": "MIG/MAG manuel kaynak istasyonu",
+    "en": "Manual MIG/MAG welding station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "helmet",
+      "name": {
+        "tr": "kaynak maskesi",
+        "en": "welding helmet"
+      },
+      "description": {
+        "tr": "kaynak maskesi",
+        "en": "welding helmet"
+      }
+    },
+    {
+      "equipment_id": "blue_bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      }
+    },
+    {
+      "equipment_id": "clamp",
+      "name": {
+        "tr": "kırmızı bağlama aparatı",
+        "en": "red hold-down clamp"
+      },
+      "description": {
+        "tr": "kırmızı bağlama aparatı",
+        "en": "red hold-down clamp"
+      }
+    },
+    {
+      "equipment_id": "torch",
+      "name": {
+        "tr": "kaynak torcu",
+        "en": "welding torch"
+      },
+      "description": {
+        "tr": "kaynak torcu",
+        "en": "welding torch"
+      }
+    },
+    {
+      "equipment_id": "offcut",
+      "name": {
+        "tr": "metal profil parçası",
+        "en": "metal profile piece"
+      },
+      "description": {
+        "tr": "metal profil parçası",
+        "en": "metal profile piece"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "hooks",
+      "name": {
+        "tr": "Sağ panonun askı bölümünde",
+        "en": "on the hook section of the right board"
+      },
+      "description": {
+        "tr": "Sağ panonun askı bölümünde",
+        "en": "on the hook section of the right board"
+      }
+    },
+    {
+      "zone_id": "shelf",
+      "name": {
+        "tr": "Sağ panonun malzeme rafında",
+        "en": "on the right board component shelf"
+      },
+      "description": {
+        "tr": "Sağ panonun malzeme rafında",
+        "en": "on the right board component shelf"
+      }
+    },
+    {
+      "zone_id": "surface",
+      "name": {
+        "tr": "Ana kaynak tezgâhı yüzeyinde",
+        "en": "on the main welding table surface"
+      },
+      "description": {
+        "tr": "Ana kaynak tezgâhı yüzeyinde",
+        "en": "on the main welding table surface"
+      }
+    }
+  ]
+}

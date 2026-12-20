@@ -1,0 +1,150 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "wall",
+    "text": {
+      "tr": "Sağ üst duvarın işkence askı sırasında tam olarak 3 C tipi işkence bulunmalıdır.",
+      "en": "There must be exactly 3 C-clamps on the upper-right wall clamp hook row."
+    },
+    "applicable": true,
+    "subject": "clamp",
+    "value": 3
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "wall",
+    "text": {
+      "tr": "Sağ üst duvarın işkence askı sırasında en fazla 2 C tipi işkence bulunmalıdır.",
+      "en": "There must be at most 2 C-clamps on the upper-right wall clamp hook row."
+    },
+    "applicable": true,
+    "subject": "clamp",
+    "value": 2
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "wall",
+    "text": {
+      "tr": "Sağ üst duvarın işkence askı sırasında en az 4 C tipi işkence bulunmalıdır.",
+      "en": "There must be at least 4 C-clamps on the upper-right wall clamp hook row."
+    },
+    "applicable": true,
+    "subject": "clamp",
+    "value": 4
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana kaynak masası yüzeyinde tam olarak 1 C tipi işkence bulunmalıdır.",
+      "en": "There must be exactly 1 C-clamp on the main welding table surface."
+    },
+    "applicable": true,
+    "subject": "clamp",
+    "value": 1
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana kaynak masası yüzeyinde tam olarak 0 C tipi işkence bulunmalıdır.",
+      "en": "There must be exactly 0 C-clamps on the main welding table surface."
+    },
+    "applicable": true,
+    "subject": "clamp",
+    "value": 0
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "lower_shelf",
+    "text": {
+      "tr": "Ana tezgâhın alt rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 2 blue component bins on the lower shelf of the main bench."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 2
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "lower_shelf",
+    "text": {
+      "tr": "Ana tezgâhın alt rafında en fazla 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 1 blue component bin on the lower shelf of the main bench."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S1.03",
+    "instruction_id": "WI-08",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "staging",
+    "text": {
+      "tr": "Tezgâh sağ önündeki sarı dikdörtgen alanda tam olarak 1 metal bağlantı braketi bulunmalıdır.",
+      "en": "There must be exactly 1 metal bracket in the yellow rectangular zone at the front right of the table."
+    },
+    "applicable": true,
+    "subject": "bracket",
+    "value": 1
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S1.03",
+    "instruction_id": "WI-09",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "staging",
+    "text": {
+      "tr": "Tezgâh sağ önündeki sarı dikdörtgen alanda tam olarak 0 metal bağlantı braketi bulunmalıdır.",
+      "en": "There must be exactly 0 metal brackets in the yellow rectangular zone at the front right of the table."
+    },
+    "applicable": true,
+    "subject": "bracket",
+    "value": 0
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S3.01",
+    "instruction_id": "WI-10",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "rear_right",
+    "text": {
+      "tr": "Tezgâhın sağ arka köşesinde görünür kesilmiş metal profil artığı bulunmamalıdır.",
+      "en": "The rear-right corner of the table must be free of visible cut metal profile offcuts."
+    },
+    "applicable": true
+  }
+]

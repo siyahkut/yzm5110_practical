@@ -1,0 +1,44 @@
+{
+  "welding": {
+    "records": 240,
+    "images": 12,
+    "scenes": 6,
+    "compliant": 96,
+    "noncompliant": 88,
+    "insufficient": 56
+  },
+  "combined": {
+    "records": 968,
+    "images": 52,
+    "scenes": 24,
+    "compliant": 394,
+    "noncompliant": 348,
+    "insufficient": 226
+  },
+  "splits": {
+    "train": {
+      "records": 684,
+      "images": 36,
+      "scenes": 16,
+      "compliant": 282,
+      "noncompliant": 258,
+      "insufficient": 144
+    },
+    "val": {
+      "records": 144,
+      "images": 8,
+      "scenes": 4,
+      "compliant": 58,
+      "noncompliant": 42,
+      "insufficient": 44
+    },
+    "test": {
+      "records": 140,
+      "images": 8,
+      "scenes": 4,
+      "compliant": 54,
+      "noncompliant": 48,
+      "insufficient": 38
+    }
+  }
+}

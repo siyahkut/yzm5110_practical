@@ -1,0 +1,117 @@
+{
+  "workspace_id": "asm_002",
+  "name": {
+    "tr": "Elektronik kart montaj tezgâhı",
+    "en": "Electronics PCB assembly bench"
+  },
+  "workspace_type": "assembly",
+  "production_type": "electronics_assembly",
+  "revision": "1",
+  "description": {
+    "tr": "Elektronik kart montaj tezgâhı",
+    "en": "Electronics PCB assembly bench"
+  },
+  "equipment": [
+    {
+      "equipment_id": "bin",
+      "name": {
+        "tr": "malzeme kutusu",
+        "en": "component bin"
+      },
+      "description": {
+        "tr": "malzeme kutusu",
+        "en": "component bin"
+      }
+    },
+    {
+      "equipment_id": "blue_bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      }
+    },
+    {
+      "equipment_id": "yellow_bin",
+      "name": {
+        "tr": "sarı malzeme kutusu",
+        "en": "yellow component bin"
+      },
+      "description": {
+        "tr": "sarı malzeme kutusu",
+        "en": "yellow component bin"
+      }
+    },
+    {
+      "equipment_id": "pcb",
+      "name": {
+        "tr": "baskılı devre kartı",
+        "en": "printed circuit board"
+      },
+      "description": {
+        "tr": "baskılı devre kartı",
+        "en": "printed circuit board"
+      }
+    },
+    {
+      "equipment_id": "soldering_iron",
+      "name": {
+        "tr": "havya",
+        "en": "soldering iron"
+      },
+      "description": {
+        "tr": "havya",
+        "en": "soldering iron"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "panel_row",
+      "name": {
+        "tr": "Ana panodaki tek kutu sırasında",
+        "en": "in the single bin row on the main board"
+      },
+      "description": {
+        "tr": "Ana panodaki tek kutu sırasında",
+        "en": "in the single bin row on the main board"
+      }
+    },
+    {
+      "zone_id": "mat",
+      "name": {
+        "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil)",
+        "en": "on the main blue work mat (including its holder)"
+      },
+      "description": {
+        "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil)",
+        "en": "on the main blue work mat (including its holder)"
+      }
+    },
+    {
+      "zone_id": "iron_holder",
+      "name": {
+        "tr": "Havya standında",
+        "en": "in the soldering iron holder"
+      },
+      "description": {
+        "tr": "Havya standında",
+        "en": "in the soldering iron holder"
+      }
+    },
+    {
+      "zone_id": "right_edge",
+      "name": {
+        "tr": "Ana tezgâhın sağ ön yüzeyinde",
+        "en": "on the right-front surface of the main bench"
+      },
+      "description": {
+        "tr": "Ana tezgâhın sağ ön yüzeyinde",
+        "en": "on the right-front surface of the main bench"
+      }
+    }
+  ]
+}

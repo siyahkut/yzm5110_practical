@@ -1,0 +1,147 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S2.01",
+    "instruction_id": "WI-01",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "tools",
+    "text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında pense bulunmalıdır.",
+      "en": "The pliers must be in the marked HAND TOOLS bench zone."
+    },
+    "applicable": true,
+    "subject": "pliers"
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S2.01",
+    "instruction_id": "WI-02",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "tools",
+    "text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında ayarlı anahtar bulunmalıdır.",
+      "en": "The adjustable wrench must be in the marked HAND TOOLS bench zone."
+    },
+    "applicable": true,
+    "subject": "adjustable_wrench"
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S2.01",
+    "instruction_id": "WI-03",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "tools",
+    "text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında hortum kesici bulunmalıdır.",
+      "en": "The hose cutter must be in the marked HAND TOOLS bench zone."
+    },
+    "applicable": true,
+    "subject": "hose_cutter"
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "tools",
+    "text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında tam olarak 1 pense bulunmalıdır.",
+      "en": "There must be exactly 1 pair of pliers in the marked HAND TOOLS bench zone."
+    },
+    "applicable": true,
+    "subject": "pliers",
+    "value": 1
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "tools",
+    "text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında tam olarak 0 pense bulunmalıdır.",
+      "en": "There must be exactly 0 pairs of pliers in the marked HAND TOOLS bench zone."
+    },
+    "applicable": true,
+    "subject": "pliers",
+    "value": 0
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "fittings",
+    "text": {
+      "tr": "FITTINGS işaretli tezgâh alanında en az 3 pnömatik bağlantı elemanı bulunmalıdır.",
+      "en": "There must be at least 3 pneumatic fittings in the marked FITTINGS bench zone."
+    },
+    "applicable": true,
+    "subject": "fitting",
+    "value": 3
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "fittings",
+    "text": {
+      "tr": "FITTINGS işaretli tezgâh alanında en fazla 2 pnömatik bağlantı elemanı bulunmalıdır.",
+      "en": "There must be at most 2 pneumatic fittings in the marked FITTINGS bench zone."
+    },
+    "applicable": true,
+    "subject": "fitting",
+    "value": 2
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S1.03",
+    "instruction_id": "WI-08",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "left",
+    "text": {
+      "tr": "Ana tezgâhın sol yarısında en az 3 pnömatik silindir bulunmalıdır.",
+      "en": "There must be at least 3 pneumatic cylinders on the left half of the main bench."
+    },
+    "applicable": true,
+    "subject": "cylinder",
+    "value": 3
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S1.03",
+    "instruction_id": "WI-09",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "left",
+    "text": {
+      "tr": "Ana tezgâhın sol yarısında en fazla 2 pnömatik silindir bulunmalıdır.",
+      "en": "There must be at most 2 pneumatic cylinders on the left half of the main bench."
+    },
+    "applicable": true,
+    "subject": "cylinder",
+    "value": 2
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S3.01",
+    "instruction_id": "WI-10",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "front",
+    "text": {
+      "tr": "Ana tezgâhın ön orta yüzeyinde görünür sıvı birikintisi bulunmamalıdır.",
+      "en": "The front-middle surface of the main bench must be free of visible pooled liquid."
+    },
+    "applicable": true
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "maintenance_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Bakım istasyonu düzeni",
+      "en": "Maintenance station organization"
+    },
+    "original_text": {
+      "tr": "Tezgâhta iki tornavida bulunmalıdır. Çekiç takım panosunda olmalıdır. Operatör geçiş alanı boş bırakılmalıdır. Tezgâh yüzeyinde görünür yağ ve kir bulunmamalıdır.",
+      "en": "There must be exactly two screwdrivers on the workbench. The hammer must be on the tool board. The operator walkway must be kept clear. There must be no visible oil or dirt on the workbench surface."
+    }
+  }
+]

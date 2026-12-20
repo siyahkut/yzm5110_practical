@@ -1,0 +1,84 @@
+{
+  "workspace_id": "cnc_005",
+  "name": {
+    "tr": "CNC dik işleme merkezi",
+    "en": "Vertical CNC machining center"
+  },
+  "workspace_type": "cnc",
+  "production_type": "cnc_machining",
+  "revision": "1",
+  "description": {
+    "tr": "CNC dik işleme merkezi",
+    "en": "Vertical CNC machining center"
+  },
+  "equipment": [
+    {
+      "equipment_id": "vise",
+      "name": {
+        "tr": "Mengene",
+        "en": "Vise"
+      },
+      "description": {
+        "tr": "Mengene",
+        "en": "Vise"
+      }
+    },
+    {
+      "equipment_id": "caliper",
+      "name": {
+        "tr": "Kumpas",
+        "en": "Caliper"
+      },
+      "description": {
+        "tr": "Kumpas",
+        "en": "Caliper"
+      }
+    },
+    {
+      "equipment_id": "micrometer",
+      "name": {
+        "tr": "Mikrometre",
+        "en": "Micrometer"
+      },
+      "description": {
+        "tr": "Mikrometre",
+        "en": "Micrometer"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "machine_table",
+      "name": {
+        "tr": "Makine tablası",
+        "en": "Machine table"
+      },
+      "description": {
+        "tr": "Makine tablası",
+        "en": "Machine table"
+      }
+    },
+    {
+      "zone_id": "trolley_top",
+      "name": {
+        "tr": "Takım arabası üst rafı",
+        "en": "Tool trolley top shelf"
+      },
+      "description": {
+        "tr": "Takım arabası üst rafı",
+        "en": "Tool trolley top shelf"
+      }
+    },
+    {
+      "zone_id": "micrometer_case",
+      "name": {
+        "tr": "Mikrometre kutusu",
+        "en": "Micrometer case"
+      },
+      "description": {
+        "tr": "Mikrometre kutusu",
+        "en": "Micrometer case"
+      }
+    }
+  ]
+}

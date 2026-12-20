@@ -1,0 +1,106 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Dijital kumpas, mavi bez bölgesinde olmalıdır.",
+      "en": "The digital caliper must be in the blue cloth."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Mengene, tezgâh yüzeyi bölgesinde olmalıdır.",
+      "en": "The vise must be in the workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Sprey şişesi, tezgâh yüzeyi bölgesinde olmalıdır.",
+      "en": "The spray bottle must be in the workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Tezgâh yüzeyi alanında en az 1 dijital kumpas bulunmalıdır.",
+      "en": "The workbench surface must contain at least 1 digital calipers."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Tezgâh yüzeyi alanında tam olarak 0 dijital kumpas bulunmalıdır.",
+      "en": "The workbench surface must contain exactly 0 digital calipers."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Tezgâh yüzeyi alanında en az 2 dijital kumpas bulunmalıdır.",
+      "en": "The workbench surface must contain at least 2 digital calipers."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Tezgâh yüzeyinde görünür metal talaşı bulunmamalıdır.",
+      "en": "The workbench surface must be free of visible metal chips."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "cnc_002",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC freze istasyonu",
+      "en": "CNC milling station"
+    },
+    "original_text": {
+      "tr": "Makine tablasında görünür metal talaşı bulunmamalıdır.",
+      "en": "The machine table must be free of visible metal chips."
+    }
+  }
+]

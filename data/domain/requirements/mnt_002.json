@@ -1,0 +1,147 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Takım panosunda tam olarak 4 tornavida bulunmalıdır.",
+      "en": "There must be exactly 4 screwdrivers on the tool board."
+    },
+    "applicable": true,
+    "subject": "screwdriver",
+    "value": 4
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Takım panosunda tam olarak 2 tornavida bulunmalıdır.",
+      "en": "There must be exactly 2 screwdrivers on the tool board."
+    },
+    "applicable": true,
+    "subject": "screwdriver",
+    "value": 2
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Takım panosunda en az 2 tornavida bulunmalıdır.",
+      "en": "There must be at least 2 screwdrivers on the tool board."
+    },
+    "applicable": true,
+    "subject": "screwdriver",
+    "value": 2
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Takım panosunda en fazla 1 tornavida bulunmalıdır.",
+      "en": "There must be at most 1 screwdrivers on the tool board."
+    },
+    "applicable": true,
+    "subject": "screwdriver",
+    "value": 1
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Takım panosunda en fazla 4 tornavida bulunmalıdır.",
+      "en": "There must be at most 4 screwdrivers on the tool board."
+    },
+    "applicable": true,
+    "subject": "screwdriver",
+    "value": 4
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Takım panosunda tam olarak 0 tornavida bulunmalıdır.",
+      "en": "There must be exactly 0 screwdrivers on the tool board."
+    },
+    "applicable": true,
+    "subject": "screwdriver",
+    "value": 0
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S2.01",
+    "instruction_id": "WI-07",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Multimetre takım panosunda olmalıdır.",
+      "en": "The multimeter must be on the tool board."
+    },
+    "applicable": true,
+    "subject": "multimeter"
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S2.01",
+    "instruction_id": "WI-08",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "workbench",
+    "text": {
+      "tr": "Multimetre tezgâhta olmalıdır.",
+      "en": "The multimeter must be on the workbench."
+    },
+    "applicable": true,
+    "subject": "multimeter"
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S2.01",
+    "instruction_id": "WI-09",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Pense takım panosunda olmalıdır.",
+      "en": "The pliers must be on the tool board."
+    },
+    "applicable": true,
+    "subject": "pliers"
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S3.01",
+    "instruction_id": "WI-10",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâhta görünür yağ veya kir bulunmamalıdır.",
+      "en": "No visible oil or dirt may be present on the workbench."
+    },
+    "applicable": true
+  }
+]

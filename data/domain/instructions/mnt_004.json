@@ -1,0 +1,106 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Üst takım tablasında en az 1 matkap bulunmalıdır.",
+      "en": "There must be at least 1 drills in the top tool tray."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Üst takım tablasında en fazla 0 matkap bulunmalıdır.",
+      "en": "There must be at most 0 drills in the top tool tray."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Üst takım tablasında tam olarak 1 matkap bulunmalıdır.",
+      "en": "There must be exactly 1 drills in the top tool tray."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Üst takım tablasında en az 2 matkap bulunmalıdır.",
+      "en": "There must be at least 2 drills in the top tool tray."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Üst takım tablasında en fazla 2 matkap bulunmalıdır.",
+      "en": "There must be at most 2 drills in the top tool tray."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Üst takım tablasında en az 1 şerit metre bulunmalıdır.",
+      "en": "There must be at least 1 tape measures in the top tool tray."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Üst takım tablasında en fazla 0 şerit metre bulunmalıdır.",
+      "en": "There must be at most 0 tape measures in the top tool tray."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "mnt_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Mobil bakım arabası",
+      "en": "Mobile maintenance cart"
+    },
+    "original_text": {
+      "tr": "Matkap üst takım tablasında olmalıdır.",
+      "en": "The drill must be in the top tool tray."
+    }
+  }
+]

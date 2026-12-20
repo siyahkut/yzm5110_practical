@@ -1,0 +1,152 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "right_stack",
+    "text": {
+      "tr": "Sağ panonun dikey kutu sırasında tam olarak 3 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 3 blue component bins in the vertical bin column on the right board."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 3
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "right_stack",
+    "text": {
+      "tr": "Sağ panonun dikey kutu sırasında en fazla 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 2 blue component bins in the vertical bin column on the right board."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 2
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "right_stack",
+    "text": {
+      "tr": "Sağ panonun dikey kutu sırasında en az 3 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 3 blue component bins in the vertical bin column on the right board."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 3
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "meter_slot",
+    "text": {
+      "tr": "MULTIMETER işaretli tezgâh alanında tam olarak 1 multimetre bulunmalıdır.",
+      "en": "There must be exactly 1 multimeter in the marked MULTIMETER bench slot."
+    },
+    "applicable": true,
+    "subject": "multimeter",
+    "value": 1
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "meter_slot",
+    "text": {
+      "tr": "MULTIMETER işaretli tezgâh alanında tam olarak 0 multimetre bulunmalıdır.",
+      "en": "There must be exactly 0 multimeters in the marked MULTIMETER bench slot."
+    },
+    "applicable": true,
+    "subject": "multimeter",
+    "value": 0
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "stripper_slot",
+    "text": {
+      "tr": "WIRE STRIPPER işaretli tezgâh alanında tam olarak 1 kablo soyucu bulunmalıdır.",
+      "en": "There must be exactly 1 wire stripper in the marked WIRE STRIPPER bench slot."
+    },
+    "applicable": true,
+    "subject": "wire_stripper",
+    "value": 1
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "cutters_slot",
+    "text": {
+      "tr": "Sağ panonun CABLE CUTTERS işaretli alanında tam olarak 0 kablo kesici bulunmalıdır.",
+      "en": "There must be exactly 0 cable cutters in the marked CABLE CUTTERS slot on the right board."
+    },
+    "applicable": true,
+    "subject": "cutter",
+    "value": 0
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S1.03",
+    "instruction_id": "WI-08",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "cutters_slot",
+    "text": {
+      "tr": "Sağ panonun CABLE CUTTERS işaretli alanında tam olarak 1 kablo kesici bulunmalıdır.",
+      "en": "There must be exactly 1 cable cutter in the marked CABLE CUTTERS slot on the right board."
+    },
+    "applicable": true,
+    "subject": "cutter",
+    "value": 1
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S1.03",
+    "instruction_id": "WI-09",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "cabinet",
+    "text": {
+      "tr": "Açık elektrik panosunun iç kısmında en az 1 izole tornavida bulunmalıdır.",
+      "en": "There must be at least 1 insulated screwdriver inside the open electrical cabinet."
+    },
+    "applicable": true,
+    "subject": "screwdriver",
+    "value": 1
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S1.03",
+    "instruction_id": "WI-10",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "left_surface",
+    "text": {
+      "tr": "Tezgâhın sol çalışma yüzeyinde en az 2 kablo makarası bulunmalıdır.",
+      "en": "There must be at least 2 cable spools on the left work surface."
+    },
+    "applicable": true,
+    "subject": "cable_spool",
+    "value": 2
+  }
+]

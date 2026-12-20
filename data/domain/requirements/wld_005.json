@@ -1,0 +1,150 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "left_rack",
+    "text": {
+      "tr": "Hücrenin solundaki parça rafının üst katında tam olarak 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 1 blue component bin on the top tier of the left parts rack."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "left_rack",
+    "text": {
+      "tr": "Hücrenin solundaki parça rafının üst katında tam olarak 0 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 0 blue component bins on the top tier of the left parts rack."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 0
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "right_rack",
+    "text": {
+      "tr": "Hücrenin sağındaki parça rafının üst katında tam olarak 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 1 blue component bin on the top tier of the right parts rack."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "front_racks",
+    "text": {
+      "tr": "Hücrenin önündeki sol ve sağ parça raflarında en az 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 2 blue component bins on the left and right parts racks in front of the cell."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 2
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "front_racks",
+    "text": {
+      "tr": "Hücrenin önündeki sol ve sağ parça raflarında en fazla 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 1 blue component bin on the left and right parts racks in front of the cell."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "walkway",
+    "text": {
+      "tr": "Hücrenin önündeki sarı yaya geçiş şeridinde tam olarak 0 platform arabası bulunmalıdır.",
+      "en": "There must be exactly 0 platform trolleys in the yellow pedestrian walkway in front of the cell."
+    },
+    "applicable": true,
+    "subject": "trolley",
+    "value": 0
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "walkway",
+    "text": {
+      "tr": "Hücrenin önündeki sarı yaya geçiş şeridinde en az 1 platform arabası bulunmalıdır.",
+      "en": "There must be at least 1 platform trolley in the yellow pedestrian walkway in front of the cell."
+    },
+    "applicable": true,
+    "subject": "trolley",
+    "value": 1
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S2.02",
+    "instruction_id": "WI-08",
+    "predicate": "passageway",
+    "operator": "is_clear",
+    "zone": "walkway",
+    "text": {
+      "tr": "Hücrenin önündeki sarı yaya geçiş şeridi engelsiz olmalıdır.",
+      "en": "The yellow pedestrian walkway in front of the cell must be clear of obstructions."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S1.03",
+    "instruction_id": "WI-09",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "cell",
+    "text": {
+      "tr": "Sarı çerçeveli robot hücresinin içinde en az 1 endüstriyel robot bulunmalıdır.",
+      "en": "There must be at least 1 industrial robot inside the yellow-framed robotic cell."
+    },
+    "applicable": true,
+    "subject": "robot",
+    "value": 1
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S1.03",
+    "instruction_id": "WI-10",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "front_racks",
+    "text": {
+      "tr": "Hücrenin önündeki sol ve sağ parça raflarında en az 2 metal parça rafı bulunmalıdır.",
+      "en": "There must be at least 2 metal parts racks on the left and right parts racks in front of the cell."
+    },
+    "applicable": true,
+    "subject": "rack",
+    "value": 2
+  }
+]

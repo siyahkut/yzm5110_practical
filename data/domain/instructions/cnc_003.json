@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "Tezgâh üstünde tam 5 takım tutucu bulunmalıdır.",
+      "en": "Exactly 5 tool holders must be on the workbench top."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "Tezgâh üstünde en fazla 4 takım tutucu bulunmalıdır.",
+      "en": "At most 4 tool holders may be on the workbench top."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "Tezgâh üstünde en az 4 takım tutucu bulunmalıdır.",
+      "en": "At least 4 tool holders must be on the workbench top."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "İşaretli takım tutucu bölgesinde tam 4 takım tutucu bulunmalıdır.",
+      "en": "Exactly 4 tool holders must be in the marked tool holder zone."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "İşaretli takım tutucu bölgesinde en az 5 takım tutucu bulunmalıdır.",
+      "en": "At least 5 tool holders must be in the marked tool holder zone."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "Dijital mikrometre işaretli ölçüm aletleri bölgesinde olmalıdır.",
+      "en": "The digital micrometer must be in the marked measuring instruments zone."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "Dijital mikrometre işaretli takım tutucu bölgesinde olmalıdır.",
+      "en": "The digital micrometer must be in the marked tool holder zone."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "İşaretli üst raf depolama bölgesinde tam 2 mavi kutu bulunmalıdır.",
+      "en": "Exactly 2 blue storage bins must be in the marked upper shelf storage zone."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "İşaretli üst raf depolama bölgesinde en az 2 mavi kutu bulunmalıdır.",
+      "en": "At least 2 blue storage bins must be in the marked upper shelf storage zone."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "cnc_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Kesici takım hazırlama istasyonu",
+      "en": "Cutting tool preparation station"
+    },
+    "original_text": {
+      "tr": "İşaretli üst raf depolama bölgesinde en fazla 1 mavi kutu bulunmalıdır.",
+      "en": "At most 1 blue storage bin may be in the marked upper shelf storage zone."
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "hooks",
+    "text": {
+      "tr": "Sağ panonun askı bölümünde tam olarak 1 kaynak maskesi bulunmalıdır.",
+      "en": "There must be exactly 1 welding helmet on the hook section of the right board."
+    },
+    "applicable": true,
+    "subject": "helmet",
+    "value": 1
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "hooks",
+    "text": {
+      "tr": "Sağ panonun askı bölümünde en az 2 kaynak maskesi bulunmalıdır.",
+      "en": "There must be at least 2 welding helmets on the hook section of the right board."
+    },
+    "applicable": true,
+    "subject": "helmet",
+    "value": 2
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S2.01",
+    "instruction_id": "WI-03",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "hooks",
+    "text": {
+      "tr": "Sağ panonun askı bölümünde kaynak maskesi bulunmalıdır.",
+      "en": "The welding helmet must be on the hook section of the right board."
+    },
+    "applicable": true,
+    "subject": "helmet"
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "shelf",
+    "text": {
+      "tr": "Sağ panonun malzeme rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 2 blue component bins on the right board component shelf."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 2
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "shelf",
+    "text": {
+      "tr": "Sağ panonun malzeme rafında en fazla 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 1 blue component bin on the right board component shelf."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde tam olarak 2 kırmızı bağlama aparatı bulunmalıdır.",
+      "en": "There must be exactly 2 red hold-down clamps on the main welding table surface."
+    },
+    "applicable": true,
+    "subject": "clamp",
+    "value": 2
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde en az 3 kırmızı bağlama aparatı bulunmalıdır.",
+      "en": "There must be at least 3 red hold-down clamps on the main welding table surface."
+    },
+    "applicable": true,
+    "subject": "clamp",
+    "value": 3
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S2.01",
+    "instruction_id": "WI-08",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde kaynak torcu bulunmalıdır.",
+      "en": "The welding torch must be on the main welding table surface."
+    },
+    "applicable": true,
+    "subject": "torch"
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S1.03",
+    "instruction_id": "WI-09",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde tam olarak 0 kaynak torcu bulunmalıdır.",
+      "en": "There must be exactly 0 welding torchs on the main welding table surface."
+    },
+    "applicable": true,
+    "subject": "torch",
+    "value": 0
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S1.03",
+    "instruction_id": "WI-10",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde en az 1 metal profil parçası bulunmalıdır.",
+      "en": "There must be at least 1 metal profile piece on the main welding table surface."
+    },
+    "applicable": true,
+    "subject": "offcut",
+    "value": 1
+  }
+]

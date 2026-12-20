@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde tam olarak 2 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be exactly 2 handheld angle grinders on the main workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde en fazla 1 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be at most 1 handheld angle grinder on the main workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Tezgâh sol arka kısmındaki sarı takım alanında tam olarak 1 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be exactly 1 handheld angle grinder in the yellow tool zone at the rear left of the bench."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Tezgâh sol arka kısmındaki sarı takım alanında en az 2 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be at least 2 handheld angle grinders in the yellow tool zone at the rear left of the bench."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Sol duvar rafının alt açık katında tam olarak 1 aşındırıcı taşlama diski bulunmalıdır.",
+      "en": "There must be exactly 1 abrasive grinding disc on the lower open tier of the left wall shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde en az 2 kaynaklı metal braket bulunmalıdır.",
+      "en": "There must be at least 2 welded metal brackets on the main workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde en fazla 1 kaynaklı metal braket bulunmalıdır.",
+      "en": "There must be at most 1 welded metal bracket on the main workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Tezgâhın sağ arka kenarında görünür metal talaşı ve taşlama artığı bulunmamalıdır.",
+      "en": "The rear-right edge of the workbench must be free of visible metal chips and grinding debris."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde görünür metal talaşı veya taşlama artığı bulunmamalıdır.",
+      "en": "The main workbench surface must be free of visible metal chips or grinding debris."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "wld_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+      "en": "Post-weld grinding and finishing station"
+    },
+    "original_text": {
+      "tr": "Tezgâh altındaki görünür depolama alanında en az 1 mavi hurda kutusu bulunmalıdır.",
+      "en": "There must be at least 1 blue scrap bin in the visible storage area below the bench."
+    }
+  }
+]

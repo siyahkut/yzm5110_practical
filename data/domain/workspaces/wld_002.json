@@ -1,0 +1,117 @@
+{
+  "workspace_id": "wld_002",
+  "name": {
+    "tr": "TIG paslanmaz çelik kaynak istasyonu",
+    "en": "Stainless steel TIG welding station"
+  },
+  "workspace_type": "welding",
+  "production_type": "tig_welding",
+  "revision": "1",
+  "description": {
+    "tr": "TIG paslanmaz çelik kaynak istasyonu",
+    "en": "Stainless steel TIG welding station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "helmet",
+      "name": {
+        "tr": "kaynak maskesi",
+        "en": "welding helmet"
+      },
+      "description": {
+        "tr": "kaynak maskesi",
+        "en": "welding helmet"
+      }
+    },
+    {
+      "equipment_id": "glove",
+      "name": {
+        "tr": "kaynak eldiveni",
+        "en": "welding glove"
+      },
+      "description": {
+        "tr": "kaynak eldiveni",
+        "en": "welding glove"
+      }
+    },
+    {
+      "equipment_id": "torch",
+      "name": {
+        "tr": "TIG kaynak torcu",
+        "en": "TIG welding torch"
+      },
+      "description": {
+        "tr": "TIG kaynak torcu",
+        "en": "TIG welding torch"
+      }
+    },
+    {
+      "equipment_id": "tube",
+      "name": {
+        "tr": "metal boru",
+        "en": "metal tube"
+      },
+      "description": {
+        "tr": "metal boru",
+        "en": "metal tube"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "upper_shelf",
+      "name": {
+        "tr": "Ana panonun üst rafında",
+        "en": "on the upper shelf of the main board"
+      },
+      "description": {
+        "tr": "Ana panonun üst rafında",
+        "en": "on the upper shelf of the main board"
+      }
+    },
+    {
+      "zone_id": "glove_zone",
+      "name": {
+        "tr": "Alt duvar rafındaki sarı işaretli alanda",
+        "en": "in the yellow-marked zone on the lower wall shelf"
+      },
+      "description": {
+        "tr": "Alt duvar rafındaki sarı işaretli alanda",
+        "en": "in the yellow-marked zone on the lower wall shelf"
+      }
+    },
+    {
+      "zone_id": "torch_holder",
+      "name": {
+        "tr": "Ana panoda torç tutucusunda",
+        "en": "in the torch holder on the main board"
+      },
+      "description": {
+        "tr": "Ana panoda torç tutucusunda",
+        "en": "in the torch holder on the main board"
+      }
+    },
+    {
+      "zone_id": "tray",
+      "name": {
+        "tr": "Tezgâh üzerindeki metal tepside",
+        "en": "in the metal tray on the workbench"
+      },
+      "description": {
+        "tr": "Tezgâh üzerindeki metal tepside",
+        "en": "in the metal tray on the workbench"
+      }
+    },
+    {
+      "zone_id": "surface",
+      "name": {
+        "tr": "Ana tezgâh üst yüzeyinde (tepsi dahil)",
+        "en": "on the main table top (including the tray)"
+      },
+      "description": {
+        "tr": "Ana tezgâh üst yüzeyinde (tepsi dahil)",
+        "en": "on the main table top (including the tray)"
+      }
+    }
+  ]
+}

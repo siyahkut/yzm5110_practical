@@ -1,0 +1,73 @@
+Draft visual annotations; confirm before experiments. P=observable compliant, F=observable non-compliant, U=insufficient evidence. Rules are alternative independent runtime instructions, not a simultaneous checklist.
+
+WLD-001 | train | MIG/MAG manuel kaynak istasyonu | crop=(1185, 20, 1600, 400)
+R01 Sağ panonun askı bölümünde tam olarak 1 kaynak maskesi bulunmalıdır. | There must be exactly 1 welding helmet on the hook section of the right board. | ref=P, crop=P | One welding helmet on right board hooks.
+R02 Sağ panonun askı bölümünde en az 2 kaynak maskesi bulunmalıdır. | There must be at least 2 welding helmets on the hook section of the right board. | ref=F, crop=F | Two hooks fully visible; one helmet.
+R03 Sağ panonun askı bölümünde kaynak maskesi bulunmalıdır. | The welding helmet must be on the hook section of the right board. | ref=P, crop=P | Helmet hangs on right board hook.
+R04 Sağ panonun malzeme rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır. | There must be exactly 2 blue component bins on the right board component shelf. | ref=P, crop=P | Two clearly visible blue bins on entire shelf.
+R05 Sağ panonun malzeme rafında en fazla 1 mavi malzeme kutusu bulunmalıdır. | There must be at most 1 blue component bin on the right board component shelf. | ref=F, crop=F | Two bins exceed maximum of one.
+R06 Ana kaynak tezgâhı yüzeyinde tam olarak 2 kırmızı bağlama aparatı bulunmalıdır. | There must be exactly 2 red hold-down clamps on the main welding table surface. | ref=P, crop=U | Two red hold-down clamps visible on full table; table excluded in crop.
+R07 Ana kaynak tezgâhı yüzeyinde en az 3 kırmızı bağlama aparatı bulunmalıdır. | There must be at least 3 red hold-down clamps on the main welding table surface. | ref=F, crop=U | Full table shows two red clamps.
+R08 Ana kaynak tezgâhı yüzeyinde kaynak torcu bulunmalıdır. | The welding torch must be on the main welding table surface. | ref=P, crop=U | Torch lies on main work surface; excluded from crop.
+R09 Ana kaynak tezgâhı yüzeyinde tam olarak 0 kaynak torcu bulunmalıdır. | There must be exactly 0 welding torchs on the main welding table surface. | ref=F, crop=U | One torch on table; crop excludes table.
+R10 Ana kaynak tezgâhı yüzeyinde en az 1 metal profil parçası bulunmalıdır. | There must be at least 1 metal profile piece on the main welding table surface. | ref=P, crop=U | One hollow profile piece visible on main tabletop; crop excludes table.
+
+WLD-002 | train | TIG paslanmaz çelik kaynak istasyonu | crop=(405, 25, 1260, 385)
+R01 Ana panonun üst rafında tam olarak 2 kaynak maskesi bulunmalıdır. | There must be exactly 2 welding helmets on the upper shelf of the main board. | ref=P, crop=P | Two helmets on upper shelf.
+R02 Ana panonun üst rafında en fazla 1 kaynak maskesi bulunmalıdır. | There must be at most 1 welding helmet on the upper shelf of the main board. | ref=F, crop=F | Two helmets visible.
+R03 Ana panonun üst rafında en az 3 kaynak maskesi bulunmalıdır. | There must be at least 3 welding helmets on the upper shelf of the main board. | ref=F, crop=F | Entire upper shelf has two helmets.
+R04 Alt duvar rafındaki sarı işaretli alanda en az 1 kaynak eldiveni bulunmalıdır. | There must be at least 1 welding glove in the yellow-marked zone on the lower wall shelf. | ref=P, crop=P | Leather glove visible inside marked lower-shelf zone.
+R05 Ana panoda torç tutucusunda TIG kaynak torcu bulunmalıdır. | The TIG welding torch must be in the torch holder on the main board. | ref=P, crop=P | TIG torch visibly rests in holder.
+R06 Ana panoda torç tutucusunda tam olarak 0 TIG kaynak torcu bulunmalıdır. | There must be exactly 0 TIG welding torchs in the torch holder on the main board. | ref=F, crop=F | The holder contains a torch.
+R07 Tezgâh üzerindeki metal tepside tam olarak 3 metal boru bulunmalıdır. | There must be exactly 3 metal tubes in the metal tray on the workbench. | ref=P, crop=U | Three separate tubes rest in tray; tray excluded in crop.
+R08 Tezgâh üzerindeki metal tepside en fazla 2 metal boru bulunmalıdır. | There must be at most 2 metal tubes in the metal tray on the workbench. | ref=F, crop=U | Three tubes in tray.
+R09 Ana tezgâh üst yüzeyinde (tepsi dahil) tam olarak 4 metal boru bulunmalıdır. | There must be exactly 4 metal tubes on the main table top (including the tray). | ref=P, crop=U | Three tubes in tray and one separate on table.
+R10 Ana tezgâh üst yüzeyinde görünür metal talaşı veya taşlama artığı bulunmamalıdır. | The main table top must be free of visible metal chips or grinding debris. | ref=P, crop=U | Clean, fully visible metal surface with no discernible chips; surface excluded in crop.
+
+WLD-003 | train | Direnç punta kaynak istasyonu | crop=(1050, 200, 1672, 865)
+R01 Yan tezgâhın çalışma yüzeyinde en az 2 fikstür bulunmalıdır. | There must be at least 2 fixtures on the side workbench surface. | ref=P, crop=P | Two distinct fixture bases visible; lower-bound evidence sufficient despite table edge.
+R02 Yan tezgâhın çalışma yüzeyinde en fazla 1 fikstür bulunmalıdır. | There must be at most 1 fixture on the side workbench surface. | ref=F, crop=F | Two visible fixtures exceed one.
+R03 Yan tezgâhta pense için sarı işaretli alanda pense bulunmalıdır. | The pair of pliers must be in the yellow-marked pliers slot on the side bench. | ref=F, crop=F | Pliers lie outside the fully visible yellow silhouette.
+R04 Yan tezgâhta pense için sarı işaretli alanda tam olarak 0 pense bulunmalıdır. | There must be exactly 0 pairs of pliers in the yellow-marked pliers slot on the side bench. | ref=P, crop=P | Marked pliers area empty.
+R05 Yan tezgâhta pense için sarı işaretli alanda tam olarak 1 pense bulunmalıdır. | There must be exactly 1 pair of pliers in the yellow-marked pliers slot on the side bench. | ref=F, crop=F | Marked pliers area empty.
+R06 Yan tezgâhın çalışma yüzeyinde pense bulunmalıdır. | The pair of pliers must be on the side workbench surface. | ref=P, crop=P | Pliers on side workbench.
+R07 Yan tezgâhın alt rafında en az 1 mavi malzeme kutusu bulunmalıdır. | There must be at least 1 blue component bin on the lower shelf of the side bench. | ref=P, crop=P | One blue bin visible under bench.
+R08 Yan tezgâhın alt rafında en fazla 0 mavi malzeme kutusu bulunmalıdır. | There must be at most 0 blue component bins on the lower shelf of the side bench. | ref=F, crop=F | One blue bin visible.
+R09 Makinenin solundaki sarı işaretli kutu alanında tam olarak 1 yeşil malzeme kutusu bulunmalıdır. | There must be exactly 1 green component bin in the yellow-marked bin area to the left of the machine. | ref=P, crop=U | Green bin in dedicated left floor area, outside crop.
+R10 Yan tezgâhın çalışma yüzeyinde en az 3 düz sac parça bulunmalıdır. | There must be at least 3 flat sheet-metal pieces on the side workbench surface. | ref=P, crop=P | At least three separate flat sheet-metal pieces visible on bench.
+
+WLD-004 | train | Kaynaklı konstrüksiyon ve fikstür hazırlama istasyonu | crop=(1145, 35, 1620, 580)
+R01 Sağ üst duvarın işkence askı sırasında tam olarak 3 C tipi işkence bulunmalıdır. | There must be exactly 3 C-clamps on the upper-right wall clamp hook row. | ref=P, crop=P | Three C-clamps hang on fully visible hook row.
+R02 Sağ üst duvarın işkence askı sırasında en fazla 2 C tipi işkence bulunmalıdır. | There must be at most 2 C-clamps on the upper-right wall clamp hook row. | ref=F, crop=F | Three clamps visible.
+R03 Sağ üst duvarın işkence askı sırasında en az 4 C tipi işkence bulunmalıdır. | There must be at least 4 C-clamps on the upper-right wall clamp hook row. | ref=F, crop=F | Only three clamps on hook row.
+R04 Ana kaynak masası yüzeyinde tam olarak 1 C tipi işkence bulunmalıdır. | There must be exactly 1 C-clamp on the main welding table surface. | ref=P, crop=U | One loose C-clamp on the main tabletop, excluded from crop.
+R05 Ana kaynak masası yüzeyinde tam olarak 0 C tipi işkence bulunmalıdır. | There must be exactly 0 C-clamps on the main welding table surface. | ref=F, crop=U | One loose clamp on table.
+R06 Ana tezgâhın alt rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır. | There must be exactly 2 blue component bins on the lower shelf of the main bench. | ref=P, crop=U | Two blue bins on lower shelf, outside crop.
+R07 Ana tezgâhın alt rafında en fazla 1 mavi malzeme kutusu bulunmalıdır. | There must be at most 1 blue component bin on the lower shelf of the main bench. | ref=F, crop=U | Two bins on lower shelf.
+R08 Tezgâh sağ önündeki sarı dikdörtgen alanda tam olarak 1 metal bağlantı braketi bulunmalıdır. | There must be exactly 1 metal bracket in the yellow rectangular zone at the front right of the table. | ref=P, crop=P | One metal bracket in the fully visible marked rectangle.
+R09 Tezgâh sağ önündeki sarı dikdörtgen alanda tam olarak 0 metal bağlantı braketi bulunmalıdır. | There must be exactly 0 metal brackets in the yellow rectangular zone at the front right of the table. | ref=F, crop=F | One bracket occupies rectangle.
+R10 Tezgâhın sağ arka köşesinde görünür kesilmiş metal profil artığı bulunmamalıdır. | The rear-right corner of the table must be free of visible cut metal profile offcuts. | ref=F, crop=F | Pile of short cut profile remnants on rear-right corner; no claim about material classification beyond visual form.
+
+WLD-005 | val | Robotik ark kaynak hücresi | crop=(0, 340, 555, 765)
+R01 Hücrenin solundaki parça rafının üst katında tam olarak 1 mavi malzeme kutusu bulunmalıdır. | There must be exactly 1 blue component bin on the top tier of the left parts rack. | ref=P, crop=P | One blue bin on complete top tier of left rack.
+R02 Hücrenin solundaki parça rafının üst katında tam olarak 0 mavi malzeme kutusu bulunmalıdır. | There must be exactly 0 blue component bins on the top tier of the left parts rack. | ref=F, crop=F | One bin present on top tier.
+R03 Hücrenin sağındaki parça rafının üst katında tam olarak 1 mavi malzeme kutusu bulunmalıdır. | There must be exactly 1 blue component bin on the top tier of the right parts rack. | ref=P, crop=U | One blue bin on right rack, which is not pictured in crop.
+R04 Hücrenin önündeki sol ve sağ parça raflarında en az 2 mavi malzeme kutusu bulunmalıdır. | There must be at least 2 blue component bins on the left and right parts racks in front of the cell. | ref=P, crop=U | One blue bin per rack; crop omits the right rack.
+R05 Hücrenin önündeki sol ve sağ parça raflarında en fazla 1 mavi malzeme kutusu bulunmalıdır. | There must be at most 1 blue component bin on the left and right parts racks in front of the cell. | ref=F, crop=U | Two bins visible in reference; only left one visible in crop.
+R06 Hücrenin önündeki sarı yaya geçiş şeridinde tam olarak 0 platform arabası bulunmalıdır. | There must be exactly 0 platform trolleys in the yellow pedestrian walkway in front of the cell. | ref=F, crop=U | Trolley visibly intrudes into walkway; cropped left section does not rule out obstruction.
+R07 Hücrenin önündeki sarı yaya geçiş şeridinde en az 1 platform arabası bulunmalıdır. | There must be at least 1 platform trolley in the yellow pedestrian walkway in front of the cell. | ref=P, crop=U | One trolley overlaps the walkway; trolley outside crop.
+R08 Hücrenin önündeki sarı yaya geçiş şeridi engelsiz olmalıdır. | The yellow pedestrian walkway in front of the cell must be clear of obstructions. | ref=F, crop=U | Platform trolley visibly blocks marked walkway; crop omits most walkway.
+R09 Sarı çerçeveli robot hücresinin içinde en az 1 endüstriyel robot bulunmalıdır. | There must be at least 1 industrial robot inside the yellow-framed robotic cell. | ref=P, crop=U | One robot visible within cell; cell absent in crop.
+R10 Hücrenin önündeki sol ve sağ parça raflarında en az 2 metal parça rafı bulunmalıdır. | There must be at least 2 metal parts racks on the left and right parts racks in front of the cell. | ref=P, crop=U | Two distinct racks flanking the cell; crop omits right rack.
+
+WLD-006 | test | Kaynak sonrası taşlama ve finisaj istasyonu | crop=(680, 345, 1490, 625)
+R01 Ana çalışma tezgâhı yüzeyinde tam olarak 2 avuç taşlama makinesi bulunmalıdır. | There must be exactly 2 handheld angle grinders on the main workbench surface. | ref=P, crop=U | Two grinders on bench; crop excludes both.
+R02 Ana çalışma tezgâhı yüzeyinde en fazla 1 avuç taşlama makinesi bulunmalıdır. | There must be at most 1 handheld angle grinder on the main workbench surface. | ref=F, crop=U | Two grinders visible in reference.
+R03 Tezgâh sol arka kısmındaki sarı takım alanında tam olarak 1 avuç taşlama makinesi bulunmalıdır. | There must be exactly 1 handheld angle grinder in the yellow tool zone at the rear left of the bench. | ref=P, crop=U | One grinder in entire marked tool rectangle, omitted from crop.
+R04 Tezgâh sol arka kısmındaki sarı takım alanında en az 2 avuç taşlama makinesi bulunmalıdır. | There must be at least 2 handheld angle grinders in the yellow tool zone at the rear left of the bench. | ref=F, crop=U | Only one grinder inside yellow rectangle.
+R05 Sol duvar rafının alt açık katında tam olarak 1 aşındırıcı taşlama diski bulunmalıdır. | There must be exactly 1 abrasive grinding disc on the lower open tier of the left wall shelf. | ref=P, crop=U | One loose abrasive disc on lower open shelf, crop excludes shelf.
+R06 Ana çalışma tezgâhı yüzeyinde en az 2 kaynaklı metal braket bulunmalıdır. | There must be at least 2 welded metal brackets on the main workbench surface. | ref=P, crop=P | Two separate welded brackets visible even in crop.
+R07 Ana çalışma tezgâhı yüzeyinde en fazla 1 kaynaklı metal braket bulunmalıdır. | There must be at most 1 welded metal bracket on the main workbench surface. | ref=F, crop=F | Two visible welded brackets exceed one.
+R08 Tezgâhın sağ arka kenarında görünür metal talaşı ve taşlama artığı bulunmamalıdır. | The rear-right edge of the workbench must be free of visible metal chips and grinding debris. | ref=F, crop=F | Distinct metal fragments and grinding dust visible along right edge in both views.
+R09 Ana çalışma tezgâhı yüzeyinde görünür metal talaşı veya taşlama artığı bulunmamalıdır. | The main workbench surface must be free of visible metal chips or grinding debris. | ref=F, crop=F | Visible debris on right edge suffices to show violation even in partial view.
+R10 Tezgâh altındaki görünür depolama alanında en az 1 mavi hurda kutusu bulunmalıdır. | There must be at least 1 blue scrap bin in the visible storage area below the bench. | ref=P, crop=U | One blue scrap bin below bench; crop excludes area.

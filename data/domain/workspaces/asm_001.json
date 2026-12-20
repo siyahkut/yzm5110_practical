@@ -1,0 +1,95 @@
+{
+  "workspace_id": "asm_001",
+  "name": {
+    "tr": "Otomotiv mekanik montaj tezgâhı",
+    "en": "Automotive mechanical assembly bench"
+  },
+  "workspace_type": "assembly",
+  "production_type": "automotive_assembly",
+  "revision": "1",
+  "description": {
+    "tr": "Otomotiv mekanik montaj tezgâhı",
+    "en": "Automotive mechanical assembly bench"
+  },
+  "equipment": [
+    {
+      "equipment_id": "torque_wrench",
+      "name": {
+        "tr": "tork anahtarı",
+        "en": "torque wrench"
+      },
+      "description": {
+        "tr": "tork anahtarı",
+        "en": "torque wrench"
+      }
+    },
+    {
+      "equipment_id": "driver",
+      "name": {
+        "tr": "akülü tornavida",
+        "en": "cordless screwdriver"
+      },
+      "description": {
+        "tr": "akülü tornavida",
+        "en": "cordless screwdriver"
+      }
+    },
+    {
+      "equipment_id": "blue_bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue storage bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue storage bin"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "wrench_slot",
+      "name": {
+        "tr": "Tork anahtarı için işaretli pano alanında",
+        "en": "in the marked torque wrench slot on the board"
+      },
+      "description": {
+        "tr": "Tork anahtarı için işaretli pano alanında",
+        "en": "in the marked torque wrench slot on the board"
+      }
+    },
+    {
+      "zone_id": "driver_slot",
+      "name": {
+        "tr": "Akülü tornavida için işaretli pano alanında",
+        "en": "in the marked cordless screwdriver slot on the board"
+      },
+      "description": {
+        "tr": "Akülü tornavida için işaretli pano alanında",
+        "en": "in the marked cordless screwdriver slot on the board"
+      }
+    },
+    {
+      "zone_id": "storage",
+      "name": {
+        "tr": "Tezgâhın orta yükseltilmiş kutu rafında",
+        "en": "on the central raised bin shelf"
+      },
+      "description": {
+        "tr": "Tezgâhın orta yükseltilmiş kutu rafında",
+        "en": "on the central raised bin shelf"
+      }
+    },
+    {
+      "zone_id": "surface",
+      "name": {
+        "tr": "Ana çalışma yüzeyinde (yükseltilmiş raf hariç)",
+        "en": "on the main work surface (excluding raised shelf)"
+      },
+      "description": {
+        "tr": "Ana çalışma yüzeyinde (yükseltilmiş raf hariç)",
+        "en": "on the main work surface (excluding raised shelf)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "gauge_panel",
+    "text": {
+      "tr": "Gösterge panelinde tam olarak 4 manometre bulunmalıdır.",
+      "en": "There must be exactly 4 pressure gauges on the gauge panel."
+    },
+    "applicable": true,
+    "subject": "pressure_gauge",
+    "value": 4
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "gauge_panel",
+    "text": {
+      "tr": "Gösterge panelinde tam olarak 2 manometre bulunmalıdır.",
+      "en": "There must be exactly 2 pressure gauges on the gauge panel."
+    },
+    "applicable": true,
+    "subject": "pressure_gauge",
+    "value": 2
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "gauge_panel",
+    "text": {
+      "tr": "Gösterge panelinde en az 2 manometre bulunmalıdır.",
+      "en": "There must be at least 2 pressure gauges on the gauge panel."
+    },
+    "applicable": true,
+    "subject": "pressure_gauge",
+    "value": 2
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "gauge_panel",
+    "text": {
+      "tr": "Gösterge panelinde en fazla 1 manometre bulunmalıdır.",
+      "en": "There must be at most 1 pressure gauges on the gauge panel."
+    },
+    "applicable": true,
+    "subject": "pressure_gauge",
+    "value": 1
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "gauge_panel",
+    "text": {
+      "tr": "Gösterge panelinde en fazla 4 manometre bulunmalıdır.",
+      "en": "There must be at most 4 pressure gauges on the gauge panel."
+    },
+    "applicable": true,
+    "subject": "pressure_gauge",
+    "value": 4
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "gauge_panel",
+    "text": {
+      "tr": "Gösterge panelinde tam olarak 0 manometre bulunmalıdır.",
+      "en": "There must be exactly 0 pressure gauges on the gauge panel."
+    },
+    "applicable": true,
+    "subject": "pressure_gauge",
+    "value": 0
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S3.01",
+    "instruction_id": "WI-07",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâhta görünür yağ veya kir bulunmamalıdır.",
+      "en": "No visible oil or dirt may be present on the workbench."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S2.01",
+    "instruction_id": "WI-08",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "workbench",
+    "text": {
+      "tr": "Mengene tezgâhta olmalıdır.",
+      "en": "The vise must be on the workbench."
+    },
+    "applicable": true,
+    "subject": "vise"
+  }
+]

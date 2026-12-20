@@ -1,0 +1,6 @@
+MNT-002 train 1448x1086; crop (0.3, 0, 1, 0.75); 10 rules; labels provisional, visual review required.
+MNT-007 train 2048x1536; crop (0.25, 0, 1, 0.75); 10 rules; labels provisional, visual review required.
+MNT-003 train 2048x1152; crop (0.745, 0, 1, 0.85); 8 rules; labels provisional, visual review required.
+MNT-004 test 1536x2048; crop (0.38, 0.17, 0.99, 0.47); 8 rules; labels provisional, visual review required.
+MNT-005 val 2048x1152; crop (0.4, 0.2, 1, 0.92); 9 rules; labels provisional, visual review required.
+Labels are provisional visual annotations. Crops are correlated, not independent. Generation model version and original prompts unknown. Existing pilot files must already exist. Review crop labels before training.

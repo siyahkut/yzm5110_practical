@@ -1,0 +1,117 @@
+{
+  "workspace_id": "asm_003",
+  "name": {
+    "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+    "en": "Fastener and bracket assembly bench"
+  },
+  "workspace_type": "assembly",
+  "production_type": "fastener_assembly",
+  "revision": "1",
+  "description": {
+    "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+    "en": "Fastener and bracket assembly bench"
+  },
+  "equipment": [
+    {
+      "equipment_id": "bin",
+      "name": {
+        "tr": "malzeme kutusu",
+        "en": "component bin"
+      },
+      "description": {
+        "tr": "malzeme kutusu",
+        "en": "component bin"
+      }
+    },
+    {
+      "equipment_id": "blue_bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      }
+    },
+    {
+      "equipment_id": "wrench",
+      "name": {
+        "tr": "kombine anahtar",
+        "en": "combination wrench"
+      },
+      "description": {
+        "tr": "kombine anahtar",
+        "en": "combination wrench"
+      }
+    },
+    {
+      "equipment_id": "torque_wrench",
+      "name": {
+        "tr": "tork anahtarı",
+        "en": "torque wrench"
+      },
+      "description": {
+        "tr": "tork anahtarı",
+        "en": "torque wrench"
+      }
+    },
+    {
+      "equipment_id": "bolt",
+      "name": {
+        "tr": "cıvata",
+        "en": "bolt"
+      },
+      "description": {
+        "tr": "cıvata",
+        "en": "bolt"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "rack",
+      "name": {
+        "tr": "Ana tezgâhın yükseltilmiş kutu rafında",
+        "en": "on the main bench raised bin shelf"
+      },
+      "description": {
+        "tr": "Ana tezgâhın yükseltilmiş kutu rafında",
+        "en": "on the main bench raised bin shelf"
+      }
+    },
+    {
+      "zone_id": "board",
+      "name": {
+        "tr": "Ana panoda WRENCH 1 ve WRENCH 2 işaretli alanlarında",
+        "en": "in the WRENCH 1 and WRENCH 2 marked slots on the main board"
+      },
+      "description": {
+        "tr": "Ana panoda WRENCH 1 ve WRENCH 2 işaretli alanlarında",
+        "en": "in the WRENCH 1 and WRENCH 2 marked slots on the main board"
+      }
+    },
+    {
+      "zone_id": "torque_slot",
+      "name": {
+        "tr": "Ana panoda TORQUE WRENCH işaretli alanda",
+        "en": "in the TORQUE WRENCH marked slot on the main board"
+      },
+      "description": {
+        "tr": "Ana panoda TORQUE WRENCH işaretli alanda",
+        "en": "in the TORQUE WRENCH marked slot on the main board"
+      }
+    },
+    {
+      "zone_id": "fastener_prep",
+      "name": {
+        "tr": "FASTENER PREP işaretli yüzey alanında",
+        "en": "in the marked FASTENER PREP surface zone"
+      },
+      "description": {
+        "tr": "FASTENER PREP işaretli yüzey alanında",
+        "en": "in the marked FASTENER PREP surface zone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panodaki tek kutu sırasında tam olarak 6 malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 6 component bins in the single bin row on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panodaki tek kutu sırasında en fazla 5 malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 5 component bins in the single bin row on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panodaki tek kutu sırasında tam olarak 3 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 3 blue component bins in the single bin row on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panodaki tek kutu sırasında en az 3 sarı malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 3 yellow component bins in the single bin row on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panodaki tek kutu sırasında en az 2 sarı malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 2 yellow component bins in the single bin row on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil) tam olarak 3 baskılı devre kartı bulunmalıdır.",
+      "en": "There must be exactly 3 printed circuit boards on the main blue work mat (including its holder)."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil) en fazla 2 baskılı devre kartı bulunmalıdır.",
+      "en": "There must be at most 2 printed circuit boards on the main blue work mat (including its holder)."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil) en az 2 baskılı devre kartı bulunmalıdır.",
+      "en": "There must be at least 2 printed circuit boards on the main blue work mat (including its holder)."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Havya standında havya bulunmalıdır.",
+      "en": "The soldering iron must be in the soldering iron holder."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "asm_002",
+    "revision": "1",
+    "operation": {
+      "tr": "Elektronik kart montaj tezgâhı",
+      "en": "Electronics PCB assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın sağ ön yüzeyinde görünür kablo kırpıntısı bulunmamalıdır.",
+      "en": "The right-front surface of the main bench must be free of visible wire offcuts."
+    }
+  }
+]

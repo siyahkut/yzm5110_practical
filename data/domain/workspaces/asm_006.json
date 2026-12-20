@@ -1,0 +1,117 @@
+{
+  "workspace_id": "asm_006",
+  "name": {
+    "tr": "Malzeme hazırlama arabası",
+    "en": "Kitting trolley"
+  },
+  "workspace_type": "assembly",
+  "production_type": "industrial_kitting",
+  "revision": "1",
+  "description": {
+    "tr": "Malzeme hazırlama arabası",
+    "en": "Kitting trolley"
+  },
+  "equipment": [
+    {
+      "equipment_id": "pliers",
+      "name": {
+        "tr": "pense",
+        "en": "pliers"
+      },
+      "description": {
+        "tr": "pense",
+        "en": "pliers"
+      }
+    },
+    {
+      "equipment_id": "ratchet",
+      "name": {
+        "tr": "cırcır anahtarı",
+        "en": "ratchet handle"
+      },
+      "description": {
+        "tr": "cırcır anahtarı",
+        "en": "ratchet handle"
+      }
+    },
+    {
+      "equipment_id": "caliper",
+      "name": {
+        "tr": "dijital kumpas",
+        "en": "digital caliper"
+      },
+      "description": {
+        "tr": "dijital kumpas",
+        "en": "digital caliper"
+      }
+    },
+    {
+      "equipment_id": "bracket",
+      "name": {
+        "tr": "metal köşebent",
+        "en": "metal angle bracket"
+      },
+      "description": {
+        "tr": "metal köşebent",
+        "en": "metal angle bracket"
+      }
+    },
+    {
+      "equipment_id": "bolt",
+      "name": {
+        "tr": "cıvata",
+        "en": "bolt"
+      },
+      "description": {
+        "tr": "cıvata",
+        "en": "bolt"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "front_left",
+      "name": {
+        "tr": "Arabanın ön sol bölmesinde",
+        "en": "in the front-left compartment of the trolley"
+      },
+      "description": {
+        "tr": "Arabanın ön sol bölmesinde",
+        "en": "in the front-left compartment of the trolley"
+      }
+    },
+    {
+      "zone_id": "front_right",
+      "name": {
+        "tr": "Arabanın ön sağ bölmesinde",
+        "en": "in the front-right compartment of the trolley"
+      },
+      "description": {
+        "tr": "Arabanın ön sağ bölmesinde",
+        "en": "in the front-right compartment of the trolley"
+      }
+    },
+    {
+      "zone_id": "rear_left",
+      "name": {
+        "tr": "Arabanın arka sol bölmesinde",
+        "en": "in the rear-left compartment of the trolley"
+      },
+      "description": {
+        "tr": "Arabanın arka sol bölmesinde",
+        "en": "in the rear-left compartment of the trolley"
+      }
+    },
+    {
+      "zone_id": "rear_middle",
+      "name": {
+        "tr": "Arabanın arka orta bölmesinde",
+        "en": "in the rear-middle compartment of the trolley"
+      },
+      "description": {
+        "tr": "Arabanın arka orta bölmesinde",
+        "en": "in the rear-middle compartment of the trolley"
+      }
+    }
+  ]
+}

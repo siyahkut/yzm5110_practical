@@ -1,0 +1,51 @@
+{
+  "workspace_id": "mnt_004",
+  "name": {
+    "tr": "Mobil bakım arabası",
+    "en": "Mobile maintenance cart"
+  },
+  "workspace_type": "maintenance",
+  "production_type": "industrial_maintenance",
+  "revision": "1",
+  "description": {
+    "tr": "Mobil bakım arabası",
+    "en": "Mobile maintenance cart"
+  },
+  "equipment": [
+    {
+      "equipment_id": "drill",
+      "name": {
+        "tr": "Matkap",
+        "en": "Drill"
+      },
+      "description": {
+        "tr": "Matkap",
+        "en": "Drill"
+      }
+    },
+    {
+      "equipment_id": "tape_measure",
+      "name": {
+        "tr": "Şerit metre",
+        "en": "Tape measure"
+      },
+      "description": {
+        "tr": "Şerit metre",
+        "en": "Tape measure"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "top_tray",
+      "name": {
+        "tr": "Üst takım tablası",
+        "en": "Top tool tray"
+      },
+      "description": {
+        "tr": "Üst takım tablası",
+        "en": "Top tool tray"
+      }
+    }
+  ]
+}

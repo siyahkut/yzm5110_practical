@@ -1,0 +1,66 @@
+[
+  {
+    "id": "NEG-01",
+    "category": "Negation",
+    "text_a": "Çekiç panoda bulunmalıdır.",
+    "text_b": "Çekiç panoda bulunmamalıdır.",
+    "expected_logical_relation": "contradictory",
+    "description": "The same placement is required and prohibited."
+  },
+  {
+    "id": "LOC-01",
+    "category": "Spatial location",
+    "text_a": "Pense sağ üstte bulunmalıdır.",
+    "text_b": "Pense sol altta bulunmalıdır.",
+    "expected_logical_relation": "different_requirement",
+    "description": "The specified location changes."
+  },
+  {
+    "id": "QTY-01",
+    "category": "Quantity",
+    "text_a": "Tezgâhta 1 tornavida bulunmalıdır.",
+    "text_b": "Tezgâhta 3 tornavida bulunmalıdır.",
+    "expected_logical_relation": "different_requirement",
+    "description": "The specified screwdriver count changes."
+  },
+  {
+    "id": "OBJ-01",
+    "category": "Object identity",
+    "text_a": "Pense panoda bulunmalıdır.",
+    "text_b": "Çekiç panoda bulunmalıdır.",
+    "expected_logical_relation": "different_requirement",
+    "description": "The required object changes."
+  },
+  {
+    "id": "EQ-01",
+    "category": "Equivalent meaning",
+    "text_a": "Tezgâh temiz olmalıdır.",
+    "text_b": "Tezgâh kirli olmamalıdır.",
+    "expected_logical_relation": "equivalent_under_binary_cleanliness_definition",
+    "description": "Equivalence assumes binary cleanliness states."
+  },
+  {
+    "id": "LANG-01",
+    "category": "Cross-language equivalence",
+    "text_a": "El aletleri doğru konumda olmalıdır.",
+    "text_b": "Hand tools must be in their correct locations.",
+    "expected_logical_relation": "equivalent",
+    "description": "The same requirement is expressed in Turkish and English."
+  },
+  {
+    "id": "OPP-01",
+    "category": "Opposite states",
+    "text_a": "Geçiş alanı açık olmalıdır.",
+    "text_b": "Geçiş alanı kapalı olmalıdır.",
+    "expected_logical_relation": "contradictory",
+    "description": "The passage is required to be in opposite states."
+  },
+  {
+    "id": "CMP-01",
+    "category": "Comparison operators",
+    "text_a": "En fazla 2 kutu bulunmalıdır.",
+    "text_b": "En az 2 kutu bulunmalıdır.",
+    "expected_logical_relation": "different_requirement",
+    "description": "The bounds differ and both allow exactly two boxes."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın ön sol bölmesinde tam olarak 1 pense bulunmalıdır.",
+      "en": "There must be exactly 1 pair of pliers in the front-left compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın ön sol bölmesinde tam olarak 0 pense bulunmalıdır.",
+      "en": "There must be exactly 0 pairs of pliers in the front-left compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın ön sol bölmesinde cırcır anahtarı bulunmalıdır.",
+      "en": "The ratchet handle must be in the front-left compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın ön sağ bölmesinde cırcır anahtarı bulunmalıdır.",
+      "en": "The ratchet handle must be in the front-right compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın ön sağ bölmesinde tam olarak 1 dijital kumpas bulunmalıdır.",
+      "en": "There must be exactly 1 digital caliper in the front-right compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın ön sağ bölmesinde en fazla 0 dijital kumpas bulunmalıdır.",
+      "en": "There must be at most 0 digital calipers in the front-right compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın ön sol bölmesinde dijital kumpas bulunmalıdır.",
+      "en": "The digital caliper must be in the front-left compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın arka sol bölmesinde en az 2 metal köşebent bulunmalıdır.",
+      "en": "There must be at least 2 metal angle brackets in the rear-left compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın arka orta bölmesinde en az 3 cıvata bulunmalıdır.",
+      "en": "There must be at least 3 bolts in the rear-middle compartment of the trolley."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "asm_006",
+    "revision": "1",
+    "operation": {
+      "tr": "Malzeme hazırlama arabası",
+      "en": "Kitting trolley"
+    },
+    "original_text": {
+      "tr": "Arabanın arka orta bölmesinde en fazla 2 cıvata bulunmalıdır.",
+      "en": "There must be at most 2 bolts in the rear-middle compartment of the trolley."
+    }
+  }
+]

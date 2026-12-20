@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Sağ panonun askı bölümünde tam olarak 1 kaynak maskesi bulunmalıdır.",
+      "en": "There must be exactly 1 welding helmet on the hook section of the right board."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Sağ panonun askı bölümünde en az 2 kaynak maskesi bulunmalıdır.",
+      "en": "There must be at least 2 welding helmets on the hook section of the right board."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Sağ panonun askı bölümünde kaynak maskesi bulunmalıdır.",
+      "en": "The welding helmet must be on the hook section of the right board."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Sağ panonun malzeme rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 2 blue component bins on the right board component shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Sağ panonun malzeme rafında en fazla 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 1 blue component bin on the right board component shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde tam olarak 2 kırmızı bağlama aparatı bulunmalıdır.",
+      "en": "There must be exactly 2 red hold-down clamps on the main welding table surface."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde en az 3 kırmızı bağlama aparatı bulunmalıdır.",
+      "en": "There must be at least 3 red hold-down clamps on the main welding table surface."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde kaynak torcu bulunmalıdır.",
+      "en": "The welding torch must be on the main welding table surface."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde tam olarak 0 kaynak torcu bulunmalıdır.",
+      "en": "There must be exactly 0 welding torchs on the main welding table surface."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "wld_001",
+    "revision": "1",
+    "operation": {
+      "tr": "MIG/MAG manuel kaynak istasyonu",
+      "en": "Manual MIG/MAG welding station"
+    },
+    "original_text": {
+      "tr": "Ana kaynak tezgâhı yüzeyinde en az 1 metal profil parçası bulunmalıdır.",
+      "en": "There must be at least 1 metal profile piece on the main welding table surface."
+    }
+  }
+]

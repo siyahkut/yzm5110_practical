@@ -1,0 +1,150 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "table",
+    "text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde en az 2 fikstür bulunmalıdır.",
+      "en": "There must be at least 2 fixtures on the side workbench surface."
+    },
+    "applicable": true,
+    "subject": "fixture",
+    "value": 2
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "table",
+    "text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde en fazla 1 fikstür bulunmalıdır.",
+      "en": "There must be at most 1 fixture on the side workbench surface."
+    },
+    "applicable": true,
+    "subject": "fixture",
+    "value": 1
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S2.01",
+    "instruction_id": "WI-03",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "pliers_slot",
+    "text": {
+      "tr": "Yan tezgâhta pense için sarı işaretli alanda pense bulunmalıdır.",
+      "en": "The pair of pliers must be in the yellow-marked pliers slot on the side bench."
+    },
+    "applicable": true,
+    "subject": "pliers"
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "pliers_slot",
+    "text": {
+      "tr": "Yan tezgâhta pense için sarı işaretli alanda tam olarak 0 pense bulunmalıdır.",
+      "en": "There must be exactly 0 pairs of pliers in the yellow-marked pliers slot on the side bench."
+    },
+    "applicable": true,
+    "subject": "pliers",
+    "value": 0
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "pliers_slot",
+    "text": {
+      "tr": "Yan tezgâhta pense için sarı işaretli alanda tam olarak 1 pense bulunmalıdır.",
+      "en": "There must be exactly 1 pair of pliers in the yellow-marked pliers slot on the side bench."
+    },
+    "applicable": true,
+    "subject": "pliers",
+    "value": 1
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S2.01",
+    "instruction_id": "WI-06",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "table",
+    "text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde pense bulunmalıdır.",
+      "en": "The pair of pliers must be on the side workbench surface."
+    },
+    "applicable": true,
+    "subject": "pliers"
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "lower_shelf",
+    "text": {
+      "tr": "Yan tezgâhın alt rafında en az 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 1 blue component bin on the lower shelf of the side bench."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S1.03",
+    "instruction_id": "WI-08",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "lower_shelf",
+    "text": {
+      "tr": "Yan tezgâhın alt rafında en fazla 0 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 0 blue component bins on the lower shelf of the side bench."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 0
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S1.03",
+    "instruction_id": "WI-09",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "left_floor",
+    "text": {
+      "tr": "Makinenin solundaki sarı işaretli kutu alanında tam olarak 1 yeşil malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 1 green component bin in the yellow-marked bin area to the left of the machine."
+    },
+    "applicable": true,
+    "subject": "green_bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S1.03",
+    "instruction_id": "WI-10",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "table",
+    "text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde en az 3 düz sac parça bulunmalıdır.",
+      "en": "There must be at least 3 flat sheet-metal pieces on the side workbench surface."
+    },
+    "applicable": true,
+    "subject": "metal_piece",
+    "value": 3
+  }
+]

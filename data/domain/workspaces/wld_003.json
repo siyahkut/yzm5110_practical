@@ -1,0 +1,117 @@
+{
+  "workspace_id": "wld_003",
+  "name": {
+    "tr": "Direnç punta kaynak istasyonu",
+    "en": "Resistance spot welding station"
+  },
+  "workspace_type": "welding",
+  "production_type": "resistance_spot_welding",
+  "revision": "1",
+  "description": {
+    "tr": "Direnç punta kaynak istasyonu",
+    "en": "Resistance spot welding station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "fixture",
+      "name": {
+        "tr": "fikstür",
+        "en": "fixture"
+      },
+      "description": {
+        "tr": "fikstür",
+        "en": "fixture"
+      }
+    },
+    {
+      "equipment_id": "pliers",
+      "name": {
+        "tr": "pense",
+        "en": "pair of pliers"
+      },
+      "description": {
+        "tr": "pense",
+        "en": "pair of pliers"
+      }
+    },
+    {
+      "equipment_id": "blue_bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      }
+    },
+    {
+      "equipment_id": "green_bin",
+      "name": {
+        "tr": "yeşil malzeme kutusu",
+        "en": "green component bin"
+      },
+      "description": {
+        "tr": "yeşil malzeme kutusu",
+        "en": "green component bin"
+      }
+    },
+    {
+      "equipment_id": "metal_piece",
+      "name": {
+        "tr": "düz sac parça",
+        "en": "flat sheet-metal piece"
+      },
+      "description": {
+        "tr": "düz sac parça",
+        "en": "flat sheet-metal piece"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "table",
+      "name": {
+        "tr": "Yan tezgâhın çalışma yüzeyinde",
+        "en": "on the side workbench surface"
+      },
+      "description": {
+        "tr": "Yan tezgâhın çalışma yüzeyinde",
+        "en": "on the side workbench surface"
+      }
+    },
+    {
+      "zone_id": "pliers_slot",
+      "name": {
+        "tr": "Yan tezgâhta pense için sarı işaretli alanda",
+        "en": "in the yellow-marked pliers slot on the side bench"
+      },
+      "description": {
+        "tr": "Yan tezgâhta pense için sarı işaretli alanda",
+        "en": "in the yellow-marked pliers slot on the side bench"
+      }
+    },
+    {
+      "zone_id": "lower_shelf",
+      "name": {
+        "tr": "Yan tezgâhın alt rafında",
+        "en": "on the lower shelf of the side bench"
+      },
+      "description": {
+        "tr": "Yan tezgâhın alt rafında",
+        "en": "on the lower shelf of the side bench"
+      }
+    },
+    {
+      "zone_id": "left_floor",
+      "name": {
+        "tr": "Makinenin solundaki sarı işaretli kutu alanında",
+        "en": "in the yellow-marked bin area to the left of the machine"
+      },
+      "description": {
+        "tr": "Makinenin solundaki sarı işaretli kutu alanında",
+        "en": "in the yellow-marked bin area to the left of the machine"
+      }
+    }
+  ]
+}

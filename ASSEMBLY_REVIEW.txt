@@ -1,0 +1,73 @@
+Draft visual annotations; confirm before experiments. P=observable compliant, F=observable non-compliant, U=insufficient evidence. Rules are alternative independent runtime instructions, not a simultaneous checklist.
+
+ASM-001 | train | Otomotiv mekanik montaj tezgâhı | crop=(420, 140, 1760, 570)
+R01 Tork anahtarı için işaretli pano alanında tam olarak 1 tork anahtarı bulunmalıdır. | There must be exactly 1 torque wrench in the marked torque wrench slot on the board. | ref=P, crop=P | One wrench occupies the outlined slot.
+R02 Tork anahtarı için işaretli pano alanında tam olarak 0 tork anahtarı bulunmalıdır. | There must be exactly 0 torque wrenches in the marked torque wrench slot on the board. | ref=F, crop=F | Wrench visibly occupies the slot.
+R03 Akülü tornavida için işaretli pano alanında tam olarak 1 akülü tornavida bulunmalıdır. | There must be exactly 1 cordless screwdriver in the marked cordless screwdriver slot on the board. | ref=F, crop=F | Fully visible driver silhouette is empty.
+R04 Akülü tornavida için işaretli pano alanında tam olarak 0 akülü tornavida bulunmalıdır. | There must be exactly 0 cordless screwdrivers in the marked cordless screwdriver slot on the board. | ref=P, crop=P | Fully visible driver silhouette is empty.
+R05 Tezgâhın orta yükseltilmiş kutu rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır. | There must be exactly 2 blue storage bins on the central raised bin shelf. | ref=P, crop=P | Two blue bins on the raised shelf.
+R06 Tezgâhın orta yükseltilmiş kutu rafında en az 3 mavi malzeme kutusu bulunmalıdır. | There must be at least 3 blue storage bins on the central raised bin shelf. | ref=F, crop=F | Entire bin shelf visible, two bins.
+R07 Tezgâhın orta yükseltilmiş kutu rafında en fazla 1 mavi malzeme kutusu bulunmalıdır. | There must be at most 1 blue storage bin on the central raised bin shelf. | ref=F, crop=F | Two visible bins already exceed limit.
+R08 Ana çalışma yüzeyinde (yükseltilmiş raf hariç) akülü tornavida bulunmalıdır. | The cordless screwdriver must be on the main work surface (excluding raised shelf). | ref=P, crop=U | Driver on blue cloth on main surface; crop omits it.
+R09 Akülü tornavida için işaretli pano alanında akülü tornavida bulunmalıdır. | The cordless screwdriver must be in the marked cordless screwdriver slot on the board. | ref=F, crop=F | Marked driver slot is completely visible and empty.
+R10 Ana çalışma yüzeyinde (yükseltilmiş raf hariç) tam olarak 0 akülü tornavida bulunmalıdır. | There must be exactly 0 cordless screwdrivers on the main work surface (excluding raised shelf). | ref=F, crop=U | One driver on main surface; crop does not cover surface.
+
+ASM-002 | train | Elektronik kart montaj tezgâhı | crop=(940, 205, 1650, 410)
+R01 Ana panodaki tek kutu sırasında tam olarak 6 malzeme kutusu bulunmalıdır. | There must be exactly 6 component bins in the single bin row on the main board. | ref=P, crop=P | Three blue, one translucent, two yellow bins.
+R02 Ana panodaki tek kutu sırasında en fazla 5 malzeme kutusu bulunmalıdır. | There must be at most 5 component bins in the single bin row on the main board. | ref=F, crop=F | Six bins visible.
+R03 Ana panodaki tek kutu sırasında tam olarak 3 mavi malzeme kutusu bulunmalıdır. | There must be exactly 3 blue component bins in the single bin row on the main board. | ref=P, crop=P | Three blue bins.
+R04 Ana panodaki tek kutu sırasında en az 3 sarı malzeme kutusu bulunmalıdır. | There must be at least 3 yellow component bins in the single bin row on the main board. | ref=F, crop=F | Two yellow bins in complete row.
+R05 Ana panodaki tek kutu sırasında en az 2 sarı malzeme kutusu bulunmalıdır. | There must be at least 2 yellow component bins in the single bin row on the main board. | ref=P, crop=P | Two yellow bins visible.
+R06 Ana mavi çalışma matında (mat üzerindeki tutucu dahil) tam olarak 3 baskılı devre kartı bulunmalıdır. | There must be exactly 3 printed circuit boards on the main blue work mat (including its holder). | ref=P, crop=U | Three PCBs, including board on holder.
+R07 Ana mavi çalışma matında (mat üzerindeki tutucu dahil) en fazla 2 baskılı devre kartı bulunmalıdır. | There must be at most 2 printed circuit boards on the main blue work mat (including its holder). | ref=F, crop=U | Three boards visible in reference; crop excludes mat.
+R08 Ana mavi çalışma matında (mat üzerindeki tutucu dahil) en az 2 baskılı devre kartı bulunmalıdır. | There must be at least 2 printed circuit boards on the main blue work mat (including its holder). | ref=P, crop=U | Three boards visible in reference; crop excludes mat.
+R09 Havya standında havya bulunmalıdır. | The soldering iron must be in the soldering iron holder. | ref=P, crop=U | Iron seated in holder, not visible in crop.
+R10 Ana tezgâhın sağ ön yüzeyinde görünür kablo kırpıntısı bulunmamalıdır. | The right-front surface of the main bench must be free of visible wire offcuts. | ref=F, crop=U | Wire offcuts visible at right front; crop excludes surface.
+
+ASM-003 | train | Bağlantı elemanları ve braket montaj tezgâhı | crop=(155, 125, 1430, 565)
+R01 Ana tezgâhın yükseltilmiş kutu rafında tam olarak 5 malzeme kutusu bulunmalıdır. | There must be exactly 5 component bins on the main bench raised bin shelf. | ref=P, crop=P | Five shelf bins.
+R02 Ana tezgâhın yükseltilmiş kutu rafında en fazla 4 malzeme kutusu bulunmalıdır. | There must be at most 4 component bins on the main bench raised bin shelf. | ref=F, crop=F | Five bins visible.
+R03 Ana tezgâhın yükseltilmiş kutu rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır. | There must be exactly 2 blue component bins on the main bench raised bin shelf. | ref=P, crop=P | Two blue bins.
+R04 Ana tezgâhın yükseltilmiş kutu rafında en az 3 mavi malzeme kutusu bulunmalıdır. | There must be at least 3 blue component bins on the main bench raised bin shelf. | ref=F, crop=F | Only two blue bins in complete rack.
+R05 Ana panoda WRENCH 1 ve WRENCH 2 işaretli alanlarında tam olarak 2 kombine anahtar bulunmalıdır. | There must be exactly 2 combination wrenches in the WRENCH 1 and WRENCH 2 marked slots on the main board. | ref=P, crop=P | Two marked combination wrenches.
+R06 Ana panoda WRENCH 1 ve WRENCH 2 işaretli alanlarında en fazla 1 kombine anahtar bulunmalıdır. | There must be at most 1 combination wrench in the WRENCH 1 and WRENCH 2 marked slots on the main board. | ref=F, crop=F | Two wrenches visible.
+R07 Ana panoda TORQUE WRENCH işaretli alanda tork anahtarı bulunmalıdır. | The torque wrench must be in the TORQUE WRENCH marked slot on the main board. | ref=P, crop=P | Torque wrench in its marked board slot.
+R08 Ana panoda TORQUE WRENCH işaretli alanda tam olarak 0 tork anahtarı bulunmalıdır. | There must be exactly 0 torque wrenches in the TORQUE WRENCH marked slot on the main board. | ref=F, crop=F | Occupied torque wrench slot.
+R09 FASTENER PREP işaretli yüzey alanında en az 2 cıvata bulunmalıdır. | There must be at least 2 bolts in the marked FASTENER PREP surface zone. | ref=P, crop=U | Two distinct bolts visible in prep zone; lower zone absent in crop.
+R10 FASTENER PREP işaretli yüzey alanında en fazla 1 cıvata bulunmalıdır. | There must be at most 1 bolt in the marked FASTENER PREP surface zone. | ref=F, crop=U | At least two bolts visible; lower zone absent in crop.
+
+ASM-004 | train | Pnömatik montaj tezgâhı | crop=(690, 460, 2030, 900)
+R01 HAND TOOLS işaretli tezgâh alanında pense bulunmalıdır. | The pliers must be in the marked HAND TOOLS bench zone. | ref=P, crop=P | Pliers visibly within hand tools boundary.
+R02 HAND TOOLS işaretli tezgâh alanında ayarlı anahtar bulunmalıdır. | The adjustable wrench must be in the marked HAND TOOLS bench zone. | ref=F, crop=F | Adjustable wrench lies left of hand tools boundary.
+R03 HAND TOOLS işaretli tezgâh alanında hortum kesici bulunmalıdır. | The hose cutter must be in the marked HAND TOOLS bench zone. | ref=F, crop=F | Blue hose cutter lies outside hand tools zone.
+R04 HAND TOOLS işaretli tezgâh alanında tam olarak 1 pense bulunmalıdır. | There must be exactly 1 pair of pliers in the marked HAND TOOLS bench zone. | ref=P, crop=P | Exactly one pair of pliers in clearly marked hand tools zone.
+R05 HAND TOOLS işaretli tezgâh alanında tam olarak 0 pense bulunmalıdır. | There must be exactly 0 pairs of pliers in the marked HAND TOOLS bench zone. | ref=F, crop=F | Pliers visible.
+R06 FITTINGS işaretli tezgâh alanında en az 3 pnömatik bağlantı elemanı bulunmalıdır. | There must be at least 3 pneumatic fittings in the marked FITTINGS bench zone. | ref=P, crop=P | More than three distinct fittings visible.
+R07 FITTINGS işaretli tezgâh alanında en fazla 2 pnömatik bağlantı elemanı bulunmalıdır. | There must be at most 2 pneumatic fittings in the marked FITTINGS bench zone. | ref=F, crop=F | More than two visible fittings.
+R08 Ana tezgâhın sol yarısında en az 3 pnömatik silindir bulunmalıdır. | There must be at least 3 pneumatic cylinders on the left half of the main bench. | ref=P, crop=U | Three cylinders visible on left; crop cuts off left region.
+R09 Ana tezgâhın sol yarısında en fazla 2 pnömatik silindir bulunmalıdır. | There must be at most 2 pneumatic cylinders on the left half of the main bench. | ref=F, crop=U | Three cylinders visible on left; crop lacks enough.
+R10 Ana tezgâhın ön orta yüzeyinde görünür sıvı birikintisi bulunmamalıdır. | The front-middle surface of the main bench must be free of visible pooled liquid. | ref=F, crop=F | Large visibly wet patch; no inference about liquid composition.
+
+ASM-005 | val | Elektrik panosu montaj tezgâhı | crop=(1000, 80, 1930, 1152)
+R01 Sağ panonun dikey kutu sırasında tam olarak 3 mavi malzeme kutusu bulunmalıdır. | There must be exactly 3 blue component bins in the vertical bin column on the right board. | ref=P, crop=P | Three stacked blue bins.
+R02 Sağ panonun dikey kutu sırasında en fazla 2 mavi malzeme kutusu bulunmalıdır. | There must be at most 2 blue component bins in the vertical bin column on the right board. | ref=F, crop=F | Three blue bins visible.
+R03 Sağ panonun dikey kutu sırasında en az 3 mavi malzeme kutusu bulunmalıdır. | There must be at least 3 blue component bins in the vertical bin column on the right board. | ref=P, crop=P | Three blue bins visible.
+R04 MULTIMETER işaretli tezgâh alanında tam olarak 1 multimetre bulunmalıdır. | There must be exactly 1 multimeter in the marked MULTIMETER bench slot. | ref=F, crop=F | Complete marked slot empty; actual meter to left.
+R05 MULTIMETER işaretli tezgâh alanında tam olarak 0 multimetre bulunmalıdır. | There must be exactly 0 multimeters in the marked MULTIMETER bench slot. | ref=P, crop=P | Marked meter slot visibly empty.
+R06 WIRE STRIPPER işaretli tezgâh alanında tam olarak 1 kablo soyucu bulunmalıdır. | There must be exactly 1 wire stripper in the marked WIRE STRIPPER bench slot. | ref=F, crop=F | Marked wire stripper slot visibly empty.
+R07 Sağ panonun CABLE CUTTERS işaretli alanında tam olarak 0 kablo kesici bulunmalıdır. | There must be exactly 0 cable cutters in the marked CABLE CUTTERS slot on the right board. | ref=P, crop=P | Marked cutter silhouette visibly empty.
+R08 Sağ panonun CABLE CUTTERS işaretli alanında tam olarak 1 kablo kesici bulunmalıdır. | There must be exactly 1 cable cutter in the marked CABLE CUTTERS slot on the right board. | ref=F, crop=F | Marked cutter silhouette visibly empty.
+R09 Açık elektrik panosunun iç kısmında en az 1 izole tornavida bulunmalıdır. | There must be at least 1 insulated screwdriver inside the open electrical cabinet. | ref=P, crop=U | One screwdriver visible inside cabinet in reference; crop cuts through cabinet and tool.
+R10 Tezgâhın sol çalışma yüzeyinde en az 2 kablo makarası bulunmalıdır. | There must be at least 2 cable spools on the left work surface. | ref=P, crop=U | Two upright cable spools on the left surface; crop excludes left surface.
+
+ASM-006 | test | Malzeme hazırlama arabası | crop=(0, 300, 1152, 864)
+R01 Arabanın ön sol bölmesinde tam olarak 1 pense bulunmalıdır. | There must be exactly 1 pair of pliers in the front-left compartment of the trolley. | ref=P, crop=P | One pair of pliers in front left.
+R02 Arabanın ön sol bölmesinde tam olarak 0 pense bulunmalıdır. | There must be exactly 0 pairs of pliers in the front-left compartment of the trolley. | ref=F, crop=F | One pair of pliers visible.
+R03 Arabanın ön sol bölmesinde cırcır anahtarı bulunmalıdır. | The ratchet handle must be in the front-left compartment of the trolley. | ref=P, crop=P | Ratchet in front left.
+R04 Arabanın ön sağ bölmesinde cırcır anahtarı bulunmalıdır. | The ratchet handle must be in the front-right compartment of the trolley. | ref=F, crop=F | Ratchet visible in left, not right.
+R05 Arabanın ön sağ bölmesinde tam olarak 1 dijital kumpas bulunmalıdır. | There must be exactly 1 digital caliper in the front-right compartment of the trolley. | ref=P, crop=P | One digital caliper in front right.
+R06 Arabanın ön sağ bölmesinde en fazla 0 dijital kumpas bulunmalıdır. | There must be at most 0 digital calipers in the front-right compartment of the trolley. | ref=F, crop=F | One digital caliper visible.
+R07 Arabanın ön sol bölmesinde dijital kumpas bulunmalıdır. | The digital caliper must be in the front-left compartment of the trolley. | ref=F, crop=F | Caliper in front right, not left.
+R08 Arabanın arka sol bölmesinde en az 2 metal köşebent bulunmalıdır. | There must be at least 2 metal angle brackets in the rear-left compartment of the trolley. | ref=P, crop=U | At least two separate angle brackets in reference; crop cuts off most rear left.
+R09 Arabanın arka orta bölmesinde en az 3 cıvata bulunmalıdır. | There must be at least 3 bolts in the rear-middle compartment of the trolley. | ref=P, crop=P | At least three individual bolts visible even in partial rear middle crop.
+R10 Arabanın arka orta bölmesinde en fazla 2 cıvata bulunmalıdır. | There must be at most 2 bolts in the rear-middle compartment of the trolley. | ref=F, crop=F | More than two bolts visible in both views.

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "S1.01",
+    "category": "Seiri",
+    "question_en": "Are unnecessary items absent from the designated area?",
+    "question_tr": "Tanımlı alanda gereksiz nesne bulunmuyor mu?",
+    "requirement_key": "allowed_items",
+    "evidence_criterion": "Complete relevant area visible, or a confirmed forbidden item visible.",
+    "compliance_criterion": "No items outside allowed inventory.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S1.02",
+    "category": "Seiri",
+    "question_en": "Are all required items present?",
+    "question_tr": "Gerekli ekipmanlar mevcut mu?",
+    "requirement_key": "required_items",
+    "evidence_criterion": "All required items positively identified, or a missing item confirmed with adequate coverage and visibility of its relevant area. Non-detection alone is insufficient.",
+    "compliance_criterion": "All required item types present.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S1.03",
+    "category": "Seiri",
+    "question_en": "Are item quantities within specified limits?",
+    "question_tr": "Malzeme miktarları belirlenen sınırlar içinde mi?",
+    "requirement_key": "quantity_limits",
+    "evidence_criterion": "Distinct visible items can confirm a minimum or disprove a maximum. Confirming a maximum or proving a shortfall normally requires sufficient coverage and countability of the relevant area. Exact counts require both bounds.",
+    "compliance_criterion": "Counts satisfy specified limits.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S2.01",
+    "category": "Seiton",
+    "question_en": "Are required items in their designated locations?",
+    "question_tr": "Ekipmanlar tanımlı konumlarında mı?",
+    "requirement_key": "placement_rules",
+    "evidence_criterion": "Relevant objects and designated zones identifiable, or an explicit placement violation visible.",
+    "compliance_criterion": "Required objects satisfy location rules.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S2.02",
+    "category": "Seiton",
+    "question_en": "Are designated passageways free of obstructions?",
+    "question_tr": "Tanımlı geçiş alanları açık mı?",
+    "requirement_key": "passageways",
+    "evidence_criterion": "Relevant passageway visible, or a confirmed obstruction visible.",
+    "compliance_criterion": "No obstruction in designated passageway.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S3.01",
+    "category": "Seiso",
+    "question_en": "Are designated work surfaces free of visible contamination?",
+    "question_tr": "Tanımlı çalışma yüzeyleri görünür kirden arındırılmış mı?",
+    "requirement_key": "clean_surfaces",
+    "evidence_criterion": "Relevant surfaces visible at sufficient resolution, or confirmed contamination visible.",
+    "compliance_criterion": "No specified visible contamination.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S3.02",
+    "category": "Seiso",
+    "question_en": "Is waste confined to designated waste zones?",
+    "question_tr": "Atıklar tanımlı atık alanları içinde mi?",
+    "requirement_key": "waste_zones",
+    "evidence_criterion": "Relevant work and waste zones visible, or confirmed misplaced waste visible.",
+    "compliance_criterion": "Waste appears only in designated zones.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S4.01",
+    "category": "Seiketsu",
+    "question_en": "Are required visual markings present and legible?",
+    "question_tr": "Gerekli görsel işaretler mevcut ve okunabilir mi?",
+    "requirement_key": "visual_markings",
+    "evidence_criterion": "Required markings visible and legible, or a missing or physically illegible marking confirmed at its expected location. Inadequate resolution, blur or occlusion alone is insufficient.",
+    "compliance_criterion": "All required markings present and legible.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S4.02",
+    "category": "Seiketsu",
+    "question_en": "Does the visible layout match the specified layout requirements?",
+    "question_tr": "Görünür yerleşim tanımlı yerleşim gereksinimlerine uyuyor mu?",
+    "requirement_key": "layout_rules",
+    "evidence_criterion": "Relevant layout zones visible or an explicit layout violation visible.",
+    "compliance_criterion": "Layout satisfies all specified constraints.",
+    "single_image_supported": true
+  },
+  {
+    "id": "S5.01",
+    "category": "Shitsuke",
+    "question_en": "Has the standard been maintained over time?",
+    "question_tr": "Standartlar zaman içerisinde korunmuş mu?",
+    "requirement_key": "audit_history",
+    "evidence_criterion": "Multiple dated observations and required history available.",
+    "compliance_criterion": "Repeated observations satisfy the defined standard.",
+    "single_image_supported": false
+  }
+]

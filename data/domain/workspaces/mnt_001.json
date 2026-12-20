@@ -1,0 +1,95 @@
+{
+  "workspace_id": "mnt_001",
+  "name": {
+    "tr": "Bakım istasyonu MNT-001",
+    "en": "Maintenance station MNT-001"
+  },
+  "workspace_type": "maintenance",
+  "production_type": "industrial_maintenance",
+  "revision": "1",
+  "description": {
+    "tr": "El aletleriyle bakım yapılan bir çalışma istasyonu.",
+    "en": "A workstation for maintenance using hand tools."
+  },
+  "equipment": [
+    {
+      "equipment_id": "screwdriver",
+      "name": {
+        "tr": "Tornavida",
+        "en": "Screwdriver"
+      },
+      "description": {
+        "tr": "Vidalı bağlantılar için saplı el aleti.",
+        "en": "A handled tool for screw fasteners."
+      }
+    },
+    {
+      "equipment_id": "hammer",
+      "name": {
+        "tr": "Çekiç",
+        "en": "Hammer"
+      },
+      "description": {
+        "tr": "Saplı vurma aleti.",
+        "en": "A striking tool with a handle."
+      }
+    },
+    {
+      "equipment_id": "pliers",
+      "name": {
+        "tr": "Pense",
+        "en": "Pliers"
+      },
+      "description": {
+        "tr": "Kavrama için kullanılan el aleti.",
+        "en": "A hand tool for gripping."
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "workbench",
+      "name": {
+        "tr": "Tezgâh",
+        "en": "Workbench"
+      },
+      "description": {
+        "tr": "İş parçalarının yerleştirildiği çalışma yüzeyi.",
+        "en": "A work surface for placing workpieces."
+      }
+    },
+    {
+      "zone_id": "tool_board",
+      "name": {
+        "tr": "Takım panosu",
+        "en": "Tool board"
+      },
+      "description": {
+        "tr": "El aletleri için ayrılan dikey pano.",
+        "en": "A vertical board for hand tools."
+      }
+    },
+    {
+      "zone_id": "marked_walkway",
+      "name": {
+        "tr": "Operatör geçiş alanı",
+        "en": "Operator walkway"
+      },
+      "description": {
+        "tr": "Zeminde çizgilerle işaretli yaya yolu.",
+        "en": "A pedestrian route marked by lines on the floor."
+      }
+    },
+    {
+      "zone_id": "waste_bin",
+      "name": {
+        "tr": "Atık kutusu",
+        "en": "Waste bin"
+      },
+      "description": {
+        "tr": "Atık toplama kabının iç hacmi.",
+        "en": "The interior of the waste collection container."
+      }
+    }
+  ]
+}

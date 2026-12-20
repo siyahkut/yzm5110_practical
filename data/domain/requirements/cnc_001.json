@@ -1,0 +1,103 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "parts_mat",
+    "text": {
+      "tr": "Parça matı alanında tam olarak 3 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain exactly 3 cylindrical workpieces."
+    },
+    "applicable": true,
+    "subject": "shaft",
+    "value": 3
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "parts_mat",
+    "text": {
+      "tr": "Parça matı alanında tam olarak 2 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain exactly 2 cylindrical workpieces."
+    },
+    "applicable": true,
+    "subject": "shaft",
+    "value": 2
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "parts_mat",
+    "text": {
+      "tr": "Parça matı alanında en az 2 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain at least 2 cylindrical workpieces."
+    },
+    "applicable": true,
+    "subject": "shaft",
+    "value": 2
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "parts_mat",
+    "text": {
+      "tr": "Parça matı alanında en fazla 1 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain at most 1 cylindrical workpieces."
+    },
+    "applicable": true,
+    "subject": "shaft",
+    "value": 1
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S2.01",
+    "instruction_id": "WI-05",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "workbench",
+    "text": {
+      "tr": "Dijital kumpas, tezgâh yüzeyi bölgesinde olmalıdır.",
+      "en": "The digital caliper must be in the workbench surface."
+    },
+    "applicable": true,
+    "subject": "caliper"
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S2.01",
+    "instruction_id": "WI-06",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "left_floor",
+    "text": {
+      "tr": "Talaş kutusu, sol zemin alanı bölgesinde olmalıdır.",
+      "en": "The chip bin must be in the left floor area."
+    },
+    "applicable": true,
+    "subject": "chip_bin"
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S3.01",
+    "instruction_id": "WI-07",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "left_floor",
+    "text": {
+      "tr": "Sol zemin alanında görünür metal talaşı bulunmamalıdır.",
+      "en": "The left floor area must be free of visible metal chips."
+    },
+    "applicable": true
+  }
+]

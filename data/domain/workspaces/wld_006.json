@@ -1,0 +1,117 @@
+{
+  "workspace_id": "wld_006",
+  "name": {
+    "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+    "en": "Post-weld grinding and finishing station"
+  },
+  "workspace_type": "welding",
+  "production_type": "post_weld_finishing",
+  "revision": "1",
+  "description": {
+    "tr": "Kaynak sonrası taşlama ve finisaj istasyonu",
+    "en": "Post-weld grinding and finishing station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "grinder",
+      "name": {
+        "tr": "avuç taşlama makinesi",
+        "en": "handheld angle grinder"
+      },
+      "description": {
+        "tr": "avuç taşlama makinesi",
+        "en": "handheld angle grinder"
+      }
+    },
+    {
+      "equipment_id": "disc",
+      "name": {
+        "tr": "aşındırıcı taşlama diski",
+        "en": "abrasive grinding disc"
+      },
+      "description": {
+        "tr": "aşındırıcı taşlama diski",
+        "en": "abrasive grinding disc"
+      }
+    },
+    {
+      "equipment_id": "bracket",
+      "name": {
+        "tr": "kaynaklı metal braket",
+        "en": "welded metal bracket"
+      },
+      "description": {
+        "tr": "kaynaklı metal braket",
+        "en": "welded metal bracket"
+      }
+    },
+    {
+      "equipment_id": "bin",
+      "name": {
+        "tr": "mavi hurda kutusu",
+        "en": "blue scrap bin"
+      },
+      "description": {
+        "tr": "mavi hurda kutusu",
+        "en": "blue scrap bin"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "surface",
+      "name": {
+        "tr": "Ana çalışma tezgâhı yüzeyinde",
+        "en": "on the main workbench surface"
+      },
+      "description": {
+        "tr": "Ana çalışma tezgâhı yüzeyinde",
+        "en": "on the main workbench surface"
+      }
+    },
+    {
+      "zone_id": "tool_slot",
+      "name": {
+        "tr": "Tezgâh sol arka kısmındaki sarı takım alanında",
+        "en": "in the yellow tool zone at the rear left of the bench"
+      },
+      "description": {
+        "tr": "Tezgâh sol arka kısmındaki sarı takım alanında",
+        "en": "in the yellow tool zone at the rear left of the bench"
+      }
+    },
+    {
+      "zone_id": "disc_shelf",
+      "name": {
+        "tr": "Sol duvar rafının alt açık katında",
+        "en": "on the lower open tier of the left wall shelf"
+      },
+      "description": {
+        "tr": "Sol duvar rafının alt açık katında",
+        "en": "on the lower open tier of the left wall shelf"
+      }
+    },
+    {
+      "zone_id": "right_corner",
+      "name": {
+        "tr": "Tezgâhın sağ arka kenarında",
+        "en": "along the rear-right edge of the workbench"
+      },
+      "description": {
+        "tr": "Tezgâhın sağ arka kenarında",
+        "en": "along the rear-right edge of the workbench"
+      }
+    },
+    {
+      "zone_id": "below",
+      "name": {
+        "tr": "Tezgâh altındaki görünür depolama alanında",
+        "en": "in the visible storage area below the bench"
+      },
+      "description": {
+        "tr": "Tezgâh altındaki görünür depolama alanında",
+        "en": "in the visible storage area below the bench"
+      }
+    }
+  ]
+}

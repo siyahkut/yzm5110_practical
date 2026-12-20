@@ -1,0 +1,150 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "wrench_slot",
+    "text": {
+      "tr": "Tork anahtarı için işaretli pano alanında tam olarak 1 tork anahtarı bulunmalıdır.",
+      "en": "There must be exactly 1 torque wrench in the marked torque wrench slot on the board."
+    },
+    "applicable": true,
+    "subject": "torque_wrench",
+    "value": 1
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "wrench_slot",
+    "text": {
+      "tr": "Tork anahtarı için işaretli pano alanında tam olarak 0 tork anahtarı bulunmalıdır.",
+      "en": "There must be exactly 0 torque wrenches in the marked torque wrench slot on the board."
+    },
+    "applicable": true,
+    "subject": "torque_wrench",
+    "value": 0
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "driver_slot",
+    "text": {
+      "tr": "Akülü tornavida için işaretli pano alanında tam olarak 1 akülü tornavida bulunmalıdır.",
+      "en": "There must be exactly 1 cordless screwdriver in the marked cordless screwdriver slot on the board."
+    },
+    "applicable": true,
+    "subject": "driver",
+    "value": 1
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "driver_slot",
+    "text": {
+      "tr": "Akülü tornavida için işaretli pano alanında tam olarak 0 akülü tornavida bulunmalıdır.",
+      "en": "There must be exactly 0 cordless screwdrivers in the marked cordless screwdriver slot on the board."
+    },
+    "applicable": true,
+    "subject": "driver",
+    "value": 0
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "storage",
+    "text": {
+      "tr": "Tezgâhın orta yükseltilmiş kutu rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 2 blue storage bins on the central raised bin shelf."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 2
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "storage",
+    "text": {
+      "tr": "Tezgâhın orta yükseltilmiş kutu rafında en az 3 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 3 blue storage bins on the central raised bin shelf."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 3
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "storage",
+    "text": {
+      "tr": "Tezgâhın orta yükseltilmiş kutu rafında en fazla 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 1 blue storage bin on the central raised bin shelf."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 1
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S2.01",
+    "instruction_id": "WI-08",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana çalışma yüzeyinde (yükseltilmiş raf hariç) akülü tornavida bulunmalıdır.",
+      "en": "The cordless screwdriver must be on the main work surface (excluding raised shelf)."
+    },
+    "applicable": true,
+    "subject": "driver"
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S2.01",
+    "instruction_id": "WI-09",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "driver_slot",
+    "text": {
+      "tr": "Akülü tornavida için işaretli pano alanında akülü tornavida bulunmalıdır.",
+      "en": "The cordless screwdriver must be in the marked cordless screwdriver slot on the board."
+    },
+    "applicable": true,
+    "subject": "driver"
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S1.03",
+    "instruction_id": "WI-10",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana çalışma yüzeyinde (yükseltilmiş raf hariç) tam olarak 0 akülü tornavida bulunmalıdır.",
+      "en": "There must be exactly 0 cordless screwdrivers on the main work surface (excluding raised shelf)."
+    },
+    "applicable": true,
+    "subject": "driver",
+    "value": 0
+  }
+]

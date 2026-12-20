@@ -1,0 +1,115 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S2.01",
+    "instruction_id": "WI-01",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "blue_cloth",
+    "text": {
+      "tr": "Dijital kumpas, mavi bez bölgesinde olmalıdır.",
+      "en": "The digital caliper must be in the blue cloth."
+    },
+    "applicable": true,
+    "subject": "caliper"
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S2.01",
+    "instruction_id": "WI-02",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "workbench",
+    "text": {
+      "tr": "Mengene, tezgâh yüzeyi bölgesinde olmalıdır.",
+      "en": "The vise must be in the workbench surface."
+    },
+    "applicable": true,
+    "subject": "vise"
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S2.01",
+    "instruction_id": "WI-03",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "workbench",
+    "text": {
+      "tr": "Sprey şişesi, tezgâh yüzeyi bölgesinde olmalıdır.",
+      "en": "The spray bottle must be in the workbench surface."
+    },
+    "applicable": true,
+    "subject": "spray_bottle"
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâh yüzeyi alanında en az 1 dijital kumpas bulunmalıdır.",
+      "en": "The workbench surface must contain at least 1 digital calipers."
+    },
+    "applicable": true,
+    "subject": "caliper",
+    "value": 1
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâh yüzeyi alanında tam olarak 0 dijital kumpas bulunmalıdır.",
+      "en": "The workbench surface must contain exactly 0 digital calipers."
+    },
+    "applicable": true,
+    "subject": "caliper",
+    "value": 0
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâh yüzeyi alanında en az 2 dijital kumpas bulunmalıdır.",
+      "en": "The workbench surface must contain at least 2 digital calipers."
+    },
+    "applicable": true,
+    "subject": "caliper",
+    "value": 2
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S3.01",
+    "instruction_id": "WI-07",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâh yüzeyinde görünür metal talaşı bulunmamalıdır.",
+      "en": "The workbench surface must be free of visible metal chips."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S3.01",
+    "instruction_id": "WI-08",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "machine_table",
+    "text": {
+      "tr": "Makine tablasında görünür metal talaşı bulunmamalıdır.",
+      "en": "The machine table must be free of visible metal chips."
+    },
+    "applicable": true
+  }
+]

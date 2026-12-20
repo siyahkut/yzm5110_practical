@@ -1,0 +1,93 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "mnt_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Bakım istasyonu düzeni",
+      "en": "Maintenance station organization"
+    },
+    "original_text": {
+      "tr": "Tezgâhta iki tornavida bulunmalıdır. Çekiç takım panosunda olmalıdır. Operatör geçiş alanı boş bırakılmalıdır. Tezgâh yüzeyinde görünür yağ ve kir bulunmamalıdır.",
+      "en": "There must be exactly two screwdrivers on the workbench. The hammer must be on the tool board. The operator walkway must be kept clear. There must be no visible oil or dirt on the workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "mnt_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Alternatif bakım talimatı",
+      "en": "Alternative maintenance instruction"
+    },
+    "original_text": {
+      "tr": "Tezgâhta tam olarak üç tornavida bulunmalıdır.",
+      "en": "Exactly three screwdrivers must be present on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "mnt_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Alternatif bakım talimatı",
+      "en": "Alternative maintenance instruction"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en az iki tornavida bulunmalıdır.",
+      "en": "At least two screwdrivers must be present on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "mnt_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Alternatif bakım talimatı",
+      "en": "Alternative maintenance instruction"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en fazla iki tornavida bulunmalıdır.",
+      "en": "At most two screwdrivers may be present on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "mnt_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Alternatif bakım talimatı",
+      "en": "Alternative maintenance instruction"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en fazla bir tornavida bulunmalıdır.",
+      "en": "At most one screwdriver may be present on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "mnt_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Alternatif bakım talimatı",
+      "en": "Alternative maintenance instruction"
+    },
+    "original_text": {
+      "tr": "Çekiç tezgâh üzerinde olmalıdır.",
+      "en": "The hammer must be on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "mnt_001",
+    "revision": "1",
+    "operation": {
+      "tr": "Alternatif bakım talimatı",
+      "en": "Alternative maintenance instruction"
+    },
+    "original_text": {
+      "tr": "Tezgâhta tornavida bulunmamalıdır.",
+      "en": "No screwdrivers may be present on the workbench."
+    }
+  }
+]

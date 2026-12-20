@@ -1,0 +1,84 @@
+{
+  "workspace_id": "cnc_006",
+  "name": {
+    "tr": "CNC takım arabası",
+    "en": "CNC tool trolley"
+  },
+  "workspace_type": "cnc",
+  "production_type": "cnc_machining",
+  "revision": "1",
+  "description": {
+    "tr": "CNC takım arabası",
+    "en": "CNC tool trolley"
+  },
+  "equipment": [
+    {
+      "equipment_id": "holder",
+      "name": {
+        "tr": "Takım tutucu",
+        "en": "Tool holder"
+      },
+      "description": {
+        "tr": "Takım tutucu",
+        "en": "Tool holder"
+      }
+    },
+    {
+      "equipment_id": "caliper",
+      "name": {
+        "tr": "Dijital kumpas",
+        "en": "Digital caliper"
+      },
+      "description": {
+        "tr": "Dijital kumpas",
+        "en": "Digital caliper"
+      }
+    },
+    {
+      "equipment_id": "part",
+      "name": {
+        "tr": "İşlenmiş metal parça",
+        "en": "Machined metal part"
+      },
+      "description": {
+        "tr": "İşlenmiş metal parça",
+        "en": "Machined metal part"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "rear_row",
+      "name": {
+        "tr": "Arka takım tutucu sırası",
+        "en": "Rear tool holder row"
+      },
+      "description": {
+        "tr": "Arka takım tutucu sırası",
+        "en": "Rear tool holder row"
+      }
+    },
+    {
+      "zone_id": "blue_cloth",
+      "name": {
+        "tr": "Mavi bez",
+        "en": "Blue cloth"
+      },
+      "description": {
+        "tr": "Mavi bez",
+        "en": "Blue cloth"
+      }
+    },
+    {
+      "zone_id": "central_tray",
+      "name": {
+        "tr": "Orta tabla bölmesi",
+        "en": "Central tray compartment"
+      },
+      "description": {
+        "tr": "Orta tabla bölmesi",
+        "en": "Central tray compartment"
+      }
+    }
+  ]
+}

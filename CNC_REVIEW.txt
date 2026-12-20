@@ -1,0 +1,38 @@
+Draft visual labels. P=compliant; F=noncompliant; U=insufficient evidence. CNC-003 not supplied. Model version/prompt unconfirmed. Verify crop labels before scientific use.
+CNC-001 R01 Parça matı alanında tam olarak 3 silindirik iş parçası bulunmalıdır. | ref=P: Three separate shafts on visible mat. | crop=U: Parts mat is mostly outside crop; no reliable count.
+CNC-001 R02 Parça matı alanında tam olarak 2 silindirik iş parçası bulunmalıdır. | ref=F: Three separate shafts on visible mat. | crop=U: Parts mat is mostly outside crop; no reliable count.
+CNC-001 R03 Parça matı alanında en az 2 silindirik iş parçası bulunmalıdır. | ref=P: Three separate shafts on visible mat. | crop=U: Parts mat is mostly outside crop; no reliable count.
+CNC-001 R04 Parça matı alanında en fazla 1 silindirik iş parçası bulunmalıdır. | ref=F: Three separate shafts on visible mat. | crop=U: Parts mat is mostly outside crop; no reliable count.
+CNC-001 R05 Dijital kumpas, tezgâh yüzeyi bölgesinde olmalıdır. | ref=P: Calipers on bench. | crop=P: Rear caliper visible on bench.
+CNC-001 R06 Talaş kutusu, sol zemin alanı bölgesinde olmalıdır. | ref=P: Metal chip bin on left floor. | crop=P: Metal bin partially visible on left floor.
+CNC-001 R07 Sol zemin alanında görünür metal talaşı bulunmamalıdır. | ref=F: Loose swarf visible near metal bin. | crop=U: Floor swarf region outside crop.
+CNC-002 R01 Dijital kumpas, mavi bez bölgesinde olmalıdır. | ref=P: Caliper rests on blue cloth. | crop=P: Caliper and blue cloth visible.
+CNC-002 R02 Mengene, tezgâh yüzeyi bölgesinde olmalıdır. | ref=P: Vise mounted on bench. | crop=P: Bench vise partly visible, placement clear.
+CNC-002 R03 Sprey şişesi, tezgâh yüzeyi bölgesinde olmalıdır. | ref=P: Spray bottle on rear of bench. | crop=U: Rear bench outside crop.
+CNC-002 R04 Tezgâh yüzeyi alanında en az 1 dijital kumpas bulunmalıdır. | ref=P: One caliper confirmed; complete bench not visible for proving absence of others. | crop=P: One caliper confirmed in partial view.
+CNC-002 R05 Tezgâh yüzeyi alanında tam olarak 0 dijital kumpas bulunmalıdır. | ref=F: One caliper confirmed; complete bench not visible for proving absence of others. | crop=F: One caliper confirmed in partial view.
+CNC-002 R06 Tezgâh yüzeyi alanında en az 2 dijital kumpas bulunmalıdır. | ref=U: One caliper confirmed; complete bench not visible for proving absence of others. | crop=U: One caliper confirmed in partial view.
+CNC-002 R07 Tezgâh yüzeyinde görünür metal talaşı bulunmamalıdır. | ref=F: Scattered metal chips clearly visible. | crop=F: Scattered metal chips clearly visible.
+CNC-002 R08 Makine tablasında görünür metal talaşı bulunmamalıdır. | ref=F: Metal chips visible on machine table. | crop=U: Machine table outside crop.
+CNC-004 R01 Parça matı alanında tam olarak 4 dikdörtgen metal blok bulunmalıdır. | ref=P: Four rectangular blocks on mat. | crop=U: Rectangular block region excluded.
+CNC-004 R02 Parça matı alanında en fazla 3 dikdörtgen metal blok bulunmalıdır. | ref=F: Four rectangular blocks on mat. | crop=U: Rectangular block region excluded.
+CNC-004 R03 Parça matı alanında en az 2 dikdörtgen metal blok bulunmalıdır. | ref=P: Four rectangular blocks on mat. | crop=U: Rectangular block region excluded.
+CNC-004 R04 Parça matı alanında tam olarak 2 silindirik metal çubuk bulunmalıdır. | ref=P: Two cylindrical bars on mat. | crop=U: Parts mat and bars not fully visible; conservative unknown.
+CNC-004 R05 Parça matı alanında en fazla 1 silindirik metal çubuk bulunmalıdır. | ref=F: Two cylindrical bars on mat. | crop=U: Parts mat and bars not fully visible; conservative unknown.
+CNC-004 R06 Çekiç, tezgâh yüzeyi bölgesinde olmalıdır. | ref=P: Hammer on right of bench. | crop=P: Hammer on right of bench visible.
+CNC-004 R07 Dijital kumpas, mavi bez bölgesinde olmalıdır. | ref=P: Caliper on blue cloth. | crop=U: Caliper location outside crop.
+CNC-004 R08 Tezgâh yüzeyinde görünür metal talaşı bulunmamalıdır. | ref=F: Small metal chips visible near rear metal block. | crop=F: Rear metal chips visible.
+CNC-005 R01 Mengene, makine tablası bölgesinde olmalıdır. | ref=P: Vise mounted on machine table. | crop=P: Vise and machine table clearly visible.
+CNC-005 R02 Kumpas, takım arabası üst rafı bölgesinde olmalıdır. | ref=P: Caliper lying on top shelf. | crop=U: Trolley outside crop.
+CNC-005 R03 Mikrometre, mikrometre kutusu bölgesinde olmalıdır. | ref=P: Micrometer visible inside open case. | crop=U: Case outside crop.
+CNC-005 R04 Takım arabası üst rafı alanında en az 1 kumpas bulunmalıdır. | ref=P: One caliper visible; exact inventory not certified due overlapping objects. | crop=U: Trolley outside crop.
+CNC-005 R05 Takım arabası üst rafı alanında tam olarak 0 kumpas bulunmalıdır. | ref=F: One caliper visible; exact inventory not certified due overlapping objects. | crop=U: Trolley outside crop.
+CNC-005 R06 Takım arabası üst rafı alanında en az 2 kumpas bulunmalıdır. | ref=U: One caliper visible; exact inventory not certified due overlapping objects. | crop=U: Trolley outside crop.
+CNC-005 R07 Makine tablasında görünür metal talaşı bulunmamalıdır. | ref=F: Chips visible on machine table. | crop=F: Chips visible around vise.
+CNC-006 R01 Arka takım tutucu sırası alanında tam olarak 7 takım tutucu bulunmalıdır. | ref=P: Seven distinct holders in rear row. | crop=U: At least two holders visible; left end of row outside crop.
+CNC-006 R02 Arka takım tutucu sırası alanında en az 2 takım tutucu bulunmalıdır. | ref=P: Seven distinct holders in rear row. | crop=P: At least two holders visible; left end of row outside crop.
+CNC-006 R03 Arka takım tutucu sırası alanında en fazla 1 takım tutucu bulunmalıdır. | ref=F: Seven distinct holders in rear row. | crop=F: At least two holders visible; left end of row outside crop.
+CNC-006 R04 Arka takım tutucu sırası alanında en fazla 7 takım tutucu bulunmalıdır. | ref=P: Seven distinct holders in rear row. | crop=U: At least two holders visible; left end of row outside crop.
+CNC-006 R05 Arka takım tutucu sırası alanında tam olarak 5 takım tutucu bulunmalıdır. | ref=F: Seven distinct holders in rear row. | crop=U: At least two holders visible; left end of row outside crop.
+CNC-006 R06 Dijital kumpas, mavi bez bölgesinde olmalıdır. | ref=P: Caliper on blue cloth. | crop=U: Caliper outside crop.
+CNC-006 R07 İşlenmiş metal parça, orta tabla bölmesi bölgesinde olmalıdır. | ref=P: Machined metal parts in central compartment. | crop=P: Machined parts visible in central compartment.

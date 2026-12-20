@@ -1,0 +1,119 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en az 1 dişli kutusu gövdesi bulunmalıdır.",
+      "en": "There must be at least 1 gear housings on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en az 2 dişli kutusu gövdesi bulunmalıdır.",
+      "en": "There must be at least 2 gear housings on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en fazla 0 dişli kutusu gövdesi bulunmalıdır.",
+      "en": "There must be at most 0 gear housings on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en fazla 1 dişli kutusu gövdesi bulunmalıdır.",
+      "en": "There must be at most 1 gear housings on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta tam olarak 2 dişli kutusu gövdesi bulunmalıdır.",
+      "en": "There must be exactly 2 gear housings on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta en fazla 2 dişli kutusu gövdesi bulunmalıdır.",
+      "en": "There must be at most 2 gear housings on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Çekiç tezgâhta olmalıdır.",
+      "en": "The hammer must be on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta görünür yağ veya kir bulunmamalıdır.",
+      "en": "No visible oil or dirt may be present on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "mnt_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Mekanik bakım istasyonu",
+      "en": "Mechanical maintenance station"
+    },
+    "original_text": {
+      "tr": "Mengene tezgâhta olmalıdır.",
+      "en": "The vise must be on the workbench."
+    }
+  }
+]

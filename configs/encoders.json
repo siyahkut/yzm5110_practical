@@ -1,0 +1,23 @@
+{
+    "visual": {
+        "name": "dinov3-vitb16",
+        "model_path": "models/pretrained/dinov3-vitb16",
+        "image_size": 224,
+        "frozen": true
+    },
+    "text": {
+        "name": "bge-m3",
+        "model_id": "BAAI/bge-m3",
+        "model_path": "models/pretrained/bge-m3",
+        "max_length": 512,
+        "pooling": "cls",
+        "normalize": true,
+        "frozen": true
+    },
+    "visual_alternative": {
+        "name": "dinov2-registers-base",
+        "model_path": "models/pretrained/dinov2-registers-base",
+        "image_size": 224,
+        "frozen": true
+    }
+}

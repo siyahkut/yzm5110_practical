@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında pense bulunmalıdır.",
+      "en": "The pliers must be in the marked HAND TOOLS bench zone."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında ayarlı anahtar bulunmalıdır.",
+      "en": "The adjustable wrench must be in the marked HAND TOOLS bench zone."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında hortum kesici bulunmalıdır.",
+      "en": "The hose cutter must be in the marked HAND TOOLS bench zone."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında tam olarak 1 pense bulunmalıdır.",
+      "en": "There must be exactly 1 pair of pliers in the marked HAND TOOLS bench zone."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "HAND TOOLS işaretli tezgâh alanında tam olarak 0 pense bulunmalıdır.",
+      "en": "There must be exactly 0 pairs of pliers in the marked HAND TOOLS bench zone."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "FITTINGS işaretli tezgâh alanında en az 3 pnömatik bağlantı elemanı bulunmalıdır.",
+      "en": "There must be at least 3 pneumatic fittings in the marked FITTINGS bench zone."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "FITTINGS işaretli tezgâh alanında en fazla 2 pnömatik bağlantı elemanı bulunmalıdır.",
+      "en": "There must be at most 2 pneumatic fittings in the marked FITTINGS bench zone."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın sol yarısında en az 3 pnömatik silindir bulunmalıdır.",
+      "en": "There must be at least 3 pneumatic cylinders on the left half of the main bench."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın sol yarısında en fazla 2 pnömatik silindir bulunmalıdır.",
+      "en": "There must be at most 2 pneumatic cylinders on the left half of the main bench."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "asm_004",
+    "revision": "1",
+    "operation": {
+      "tr": "Pnömatik montaj tezgâhı",
+      "en": "Pneumatic assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın ön orta yüzeyinde görünür sıvı birikintisi bulunmamalıdır.",
+      "en": "The front-middle surface of the main bench must be free of visible pooled liquid."
+    }
+  }
+]

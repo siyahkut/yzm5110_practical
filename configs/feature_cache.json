@@ -1,0 +1,25 @@
+{
+  "defaults": {
+    "annotations": "data/annotations/mnt_001.jsonl",
+    "manifest": "data/manifests/mnt_001_provenance.jsonl",
+    "serialization_mode": "natural",
+    "image_size": 448,
+    "storage_dtype": "float32",
+    "device": "auto",
+    "visual_batch_size": 1,
+    "text_batch_size": 8,
+    "cache_dir": "data/features",
+    "index_name": "mnt_001"
+  },
+  "pilot_domains": [
+    [
+      "data/domain/workspaces/mnt_001.json",
+      "data/domain/instructions/mnt_001.json",
+      "data/domain/requirements/mnt_001.json"
+    ]
+  ],
+  "expected_weights": {
+    "dinov3-vitb16": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+    "bge-m3": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e"
+  }
+}

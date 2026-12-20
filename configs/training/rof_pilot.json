@@ -1,0 +1,27 @@
+{
+  "experiment_name": "rof_v1_pilot",
+  "index": "data/features/indexes/mnt_001_natural.jsonl",
+  "train_split": "train",
+  "evaluation_split": "train",
+  "training_mode": "overfit_sanity",
+  "architecture": {
+    "visual_dim": 768,
+    "text_dim": 1024,
+    "hidden": 256,
+    "heads": 8,
+    "dropout": 0
+  },
+  "batch_size": 16,
+  "epochs": 150,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0,
+  "lambda_compliance": 1,
+  "seed": 42,
+  "precision": "float32",
+  "observability_threshold": 0.5,
+  "compliance_threshold": 0.5,
+  "workers": 0,
+  "device": "auto",
+  "output_dir": "results/training/rof_v1_pilot"
+}

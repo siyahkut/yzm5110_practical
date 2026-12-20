@@ -1,0 +1,84 @@
+{
+  "workspace_id": "cnc_002",
+  "name": {
+    "tr": "CNC freze istasyonu",
+    "en": "CNC milling station"
+  },
+  "workspace_type": "cnc",
+  "production_type": "cnc_machining",
+  "revision": "1",
+  "description": {
+    "tr": "CNC freze istasyonu",
+    "en": "CNC milling station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "caliper",
+      "name": {
+        "tr": "Dijital kumpas",
+        "en": "Digital caliper"
+      },
+      "description": {
+        "tr": "Dijital kumpas",
+        "en": "Digital caliper"
+      }
+    },
+    {
+      "equipment_id": "vise",
+      "name": {
+        "tr": "Mengene",
+        "en": "Vise"
+      },
+      "description": {
+        "tr": "Mengene",
+        "en": "Vise"
+      }
+    },
+    {
+      "equipment_id": "spray_bottle",
+      "name": {
+        "tr": "Sprey şişesi",
+        "en": "Spray bottle"
+      },
+      "description": {
+        "tr": "Sprey şişesi",
+        "en": "Spray bottle"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "workbench",
+      "name": {
+        "tr": "Tezgâh yüzeyi",
+        "en": "Workbench surface"
+      },
+      "description": {
+        "tr": "Tezgâh yüzeyi",
+        "en": "Workbench surface"
+      }
+    },
+    {
+      "zone_id": "machine_table",
+      "name": {
+        "tr": "Makine tablası",
+        "en": "Machine table"
+      },
+      "description": {
+        "tr": "Makine tablası",
+        "en": "Machine table"
+      }
+    },
+    {
+      "zone_id": "blue_cloth",
+      "name": {
+        "tr": "Mavi bez",
+        "en": "Blue cloth"
+      },
+      "description": {
+        "tr": "Mavi bez",
+        "en": "Blue cloth"
+      }
+    }
+  ]
+}

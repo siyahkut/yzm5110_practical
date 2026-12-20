@@ -1,0 +1,128 @@
+{
+  "workspace_id": "asm_004",
+  "name": {
+    "tr": "Pnömatik montaj tezgâhı",
+    "en": "Pneumatic assembly bench"
+  },
+  "workspace_type": "assembly",
+  "production_type": "pneumatic_assembly",
+  "revision": "1",
+  "description": {
+    "tr": "Pnömatik montaj tezgâhı",
+    "en": "Pneumatic assembly bench"
+  },
+  "equipment": [
+    {
+      "equipment_id": "pliers",
+      "name": {
+        "tr": "pense",
+        "en": "pliers"
+      },
+      "description": {
+        "tr": "pense",
+        "en": "pliers"
+      }
+    },
+    {
+      "equipment_id": "adjustable_wrench",
+      "name": {
+        "tr": "ayarlı anahtar",
+        "en": "adjustable wrench"
+      },
+      "description": {
+        "tr": "ayarlı anahtar",
+        "en": "adjustable wrench"
+      }
+    },
+    {
+      "equipment_id": "cylinder",
+      "name": {
+        "tr": "pnömatik silindir",
+        "en": "pneumatic cylinder"
+      },
+      "description": {
+        "tr": "pnömatik silindir",
+        "en": "pneumatic cylinder"
+      }
+    },
+    {
+      "equipment_id": "fitting",
+      "name": {
+        "tr": "pnömatik bağlantı elemanı",
+        "en": "pneumatic fitting"
+      },
+      "description": {
+        "tr": "pnömatik bağlantı elemanı",
+        "en": "pneumatic fitting"
+      }
+    },
+    {
+      "equipment_id": "hose_cutter",
+      "name": {
+        "tr": "hortum kesici",
+        "en": "hose cutter"
+      },
+      "description": {
+        "tr": "hortum kesici",
+        "en": "hose cutter"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "tools",
+      "name": {
+        "tr": "HAND TOOLS işaretli tezgâh alanında",
+        "en": "in the marked HAND TOOLS bench zone"
+      },
+      "description": {
+        "tr": "HAND TOOLS işaretli tezgâh alanında",
+        "en": "in the marked HAND TOOLS bench zone"
+      }
+    },
+    {
+      "zone_id": "cylinders",
+      "name": {
+        "tr": "CYLINDERS işaretli tezgâh alanında",
+        "en": "in the marked CYLINDERS bench zone"
+      },
+      "description": {
+        "tr": "CYLINDERS işaretli tezgâh alanında",
+        "en": "in the marked CYLINDERS bench zone"
+      }
+    },
+    {
+      "zone_id": "fittings",
+      "name": {
+        "tr": "FITTINGS işaretli tezgâh alanında",
+        "en": "in the marked FITTINGS bench zone"
+      },
+      "description": {
+        "tr": "FITTINGS işaretli tezgâh alanında",
+        "en": "in the marked FITTINGS bench zone"
+      }
+    },
+    {
+      "zone_id": "left",
+      "name": {
+        "tr": "Ana tezgâhın sol yarısında",
+        "en": "on the left half of the main bench"
+      },
+      "description": {
+        "tr": "Ana tezgâhın sol yarısında",
+        "en": "on the left half of the main bench"
+      }
+    },
+    {
+      "zone_id": "front",
+      "name": {
+        "tr": "Ana tezgâhın ön orta yüzeyinde",
+        "en": "on the front-middle surface of the main bench"
+      },
+      "description": {
+        "tr": "Ana tezgâhın ön orta yüzeyinde",
+        "en": "on the front-middle surface of the main bench"
+      }
+    }
+  ]
+}

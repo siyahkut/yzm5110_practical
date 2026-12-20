@@ -1,0 +1,106 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında tam olarak 4 dikdörtgen metal blok bulunmalıdır.",
+      "en": "The parts mat must contain exactly 4 rectangular metal blocks."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında en fazla 3 dikdörtgen metal blok bulunmalıdır.",
+      "en": "The parts mat must contain at most 3 rectangular metal blocks."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında en az 2 dikdörtgen metal blok bulunmalıdır.",
+      "en": "The parts mat must contain at least 2 rectangular metal blocks."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında tam olarak 2 silindirik metal çubuk bulunmalıdır.",
+      "en": "The parts mat must contain exactly 2 cylindrical metal bars."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında en fazla 1 silindirik metal çubuk bulunmalıdır.",
+      "en": "The parts mat must contain at most 1 cylindrical metal bars."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Çekiç, tezgâh yüzeyi bölgesinde olmalıdır.",
+      "en": "The hammer must be in the workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Dijital kumpas, mavi bez bölgesinde olmalıdır.",
+      "en": "The digital caliper must be in the blue cloth."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "cnc_004",
+    "revision": "1",
+    "operation": {
+      "tr": "İş parçası hazırlama istasyonu",
+      "en": "Workpiece preparation station"
+    },
+    "original_text": {
+      "tr": "Tezgâh yüzeyinde görünür metal talaşı bulunmamalıdır.",
+      "en": "The workbench surface must be free of visible metal chips."
+    }
+  }
+]

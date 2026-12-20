@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin solundaki parça rafının üst katında tam olarak 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 1 blue component bin on the top tier of the left parts rack."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin solundaki parça rafının üst katında tam olarak 0 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 0 blue component bins on the top tier of the left parts rack."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin sağındaki parça rafının üst katında tam olarak 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 1 blue component bin on the top tier of the right parts rack."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin önündeki sol ve sağ parça raflarında en az 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 2 blue component bins on the left and right parts racks in front of the cell."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin önündeki sol ve sağ parça raflarında en fazla 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 1 blue component bin on the left and right parts racks in front of the cell."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin önündeki sarı yaya geçiş şeridinde tam olarak 0 platform arabası bulunmalıdır.",
+      "en": "There must be exactly 0 platform trolleys in the yellow pedestrian walkway in front of the cell."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin önündeki sarı yaya geçiş şeridinde en az 1 platform arabası bulunmalıdır.",
+      "en": "There must be at least 1 platform trolley in the yellow pedestrian walkway in front of the cell."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin önündeki sarı yaya geçiş şeridi engelsiz olmalıdır.",
+      "en": "The yellow pedestrian walkway in front of the cell must be clear of obstructions."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Sarı çerçeveli robot hücresinin içinde en az 1 endüstriyel robot bulunmalıdır.",
+      "en": "There must be at least 1 industrial robot inside the yellow-framed robotic cell."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "wld_005",
+    "revision": "1",
+    "operation": {
+      "tr": "Robotik ark kaynak hücresi",
+      "en": "Robotic arc welding cell"
+    },
+    "original_text": {
+      "tr": "Hücrenin önündeki sol ve sağ parça raflarında en az 2 metal parça rafı bulunmalıdır.",
+      "en": "There must be at least 2 metal parts racks on the left and right parts racks in front of the cell."
+    }
+  }
+]

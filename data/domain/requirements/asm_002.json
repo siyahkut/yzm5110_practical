@@ -1,0 +1,149 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "panel_row",
+    "text": {
+      "tr": "Ana panodaki tek kutu sırasında tam olarak 6 malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 6 component bins in the single bin row on the main board."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 6
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "panel_row",
+    "text": {
+      "tr": "Ana panodaki tek kutu sırasında en fazla 5 malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 5 component bins in the single bin row on the main board."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 5
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "panel_row",
+    "text": {
+      "tr": "Ana panodaki tek kutu sırasında tam olarak 3 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 3 blue component bins in the single bin row on the main board."
+    },
+    "applicable": true,
+    "subject": "blue_bin",
+    "value": 3
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "panel_row",
+    "text": {
+      "tr": "Ana panodaki tek kutu sırasında en az 3 sarı malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 3 yellow component bins in the single bin row on the main board."
+    },
+    "applicable": true,
+    "subject": "yellow_bin",
+    "value": 3
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "panel_row",
+    "text": {
+      "tr": "Ana panodaki tek kutu sırasında en az 2 sarı malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 2 yellow component bins in the single bin row on the main board."
+    },
+    "applicable": true,
+    "subject": "yellow_bin",
+    "value": 2
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "mat",
+    "text": {
+      "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil) tam olarak 3 baskılı devre kartı bulunmalıdır.",
+      "en": "There must be exactly 3 printed circuit boards on the main blue work mat (including its holder)."
+    },
+    "applicable": true,
+    "subject": "pcb",
+    "value": 3
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "mat",
+    "text": {
+      "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil) en fazla 2 baskılı devre kartı bulunmalıdır.",
+      "en": "There must be at most 2 printed circuit boards on the main blue work mat (including its holder)."
+    },
+    "applicable": true,
+    "subject": "pcb",
+    "value": 2
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S1.03",
+    "instruction_id": "WI-08",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "mat",
+    "text": {
+      "tr": "Ana mavi çalışma matında (mat üzerindeki tutucu dahil) en az 2 baskılı devre kartı bulunmalıdır.",
+      "en": "There must be at least 2 printed circuit boards on the main blue work mat (including its holder)."
+    },
+    "applicable": true,
+    "subject": "pcb",
+    "value": 2
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S2.01",
+    "instruction_id": "WI-09",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "iron_holder",
+    "text": {
+      "tr": "Havya standında havya bulunmalıdır.",
+      "en": "The soldering iron must be in the soldering iron holder."
+    },
+    "applicable": true,
+    "subject": "soldering_iron"
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S3.01",
+    "instruction_id": "WI-10",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "right_edge",
+    "text": {
+      "tr": "Ana tezgâhın sağ ön yüzeyinde görünür kablo kırpıntısı bulunmamalıdır.",
+      "en": "The right-front surface of the main bench must be free of visible wire offcuts."
+    },
+    "applicable": true
+  }
+]

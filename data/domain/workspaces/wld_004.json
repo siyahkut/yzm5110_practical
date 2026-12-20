@@ -1,0 +1,106 @@
+{
+  "workspace_id": "wld_004",
+  "name": {
+    "tr": "Kaynaklı konstrüksiyon ve fikstür hazırlama istasyonu",
+    "en": "Welded frame and fixture preparation station"
+  },
+  "workspace_type": "welding",
+  "production_type": "welded_frame_fabrication",
+  "revision": "1",
+  "description": {
+    "tr": "Kaynaklı konstrüksiyon ve fikstür hazırlama istasyonu",
+    "en": "Welded frame and fixture preparation station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "clamp",
+      "name": {
+        "tr": "C tipi işkence",
+        "en": "C-clamp"
+      },
+      "description": {
+        "tr": "C tipi işkence",
+        "en": "C-clamp"
+      }
+    },
+    {
+      "equipment_id": "bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      }
+    },
+    {
+      "equipment_id": "bracket",
+      "name": {
+        "tr": "metal bağlantı braketi",
+        "en": "metal bracket"
+      },
+      "description": {
+        "tr": "metal bağlantı braketi",
+        "en": "metal bracket"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "wall",
+      "name": {
+        "tr": "Sağ üst duvarın işkence askı sırasında",
+        "en": "on the upper-right wall clamp hook row"
+      },
+      "description": {
+        "tr": "Sağ üst duvarın işkence askı sırasında",
+        "en": "on the upper-right wall clamp hook row"
+      }
+    },
+    {
+      "zone_id": "surface",
+      "name": {
+        "tr": "Ana kaynak masası yüzeyinde",
+        "en": "on the main welding table surface"
+      },
+      "description": {
+        "tr": "Ana kaynak masası yüzeyinde",
+        "en": "on the main welding table surface"
+      }
+    },
+    {
+      "zone_id": "lower_shelf",
+      "name": {
+        "tr": "Ana tezgâhın alt rafında",
+        "en": "on the lower shelf of the main bench"
+      },
+      "description": {
+        "tr": "Ana tezgâhın alt rafında",
+        "en": "on the lower shelf of the main bench"
+      }
+    },
+    {
+      "zone_id": "staging",
+      "name": {
+        "tr": "Tezgâh sağ önündeki sarı dikdörtgen alanda",
+        "en": "in the yellow rectangular zone at the front right of the table"
+      },
+      "description": {
+        "tr": "Tezgâh sağ önündeki sarı dikdörtgen alanda",
+        "en": "in the yellow rectangular zone at the front right of the table"
+      }
+    },
+    {
+      "zone_id": "rear_right",
+      "name": {
+        "tr": "Tezgâhın sağ arka köşesinde",
+        "en": "in the rear-right corner of the table"
+      },
+      "description": {
+        "tr": "Tezgâhın sağ arka köşesinde",
+        "en": "in the rear-right corner of the table"
+      }
+    }
+  ]
+}

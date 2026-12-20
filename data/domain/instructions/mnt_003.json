@@ -1,0 +1,106 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Gösterge panelinde tam olarak 4 manometre bulunmalıdır.",
+      "en": "There must be exactly 4 pressure gauges on the gauge panel."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Gösterge panelinde tam olarak 2 manometre bulunmalıdır.",
+      "en": "There must be exactly 2 pressure gauges on the gauge panel."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Gösterge panelinde en az 2 manometre bulunmalıdır.",
+      "en": "There must be at least 2 pressure gauges on the gauge panel."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Gösterge panelinde en fazla 1 manometre bulunmalıdır.",
+      "en": "There must be at most 1 pressure gauges on the gauge panel."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Gösterge panelinde en fazla 4 manometre bulunmalıdır.",
+      "en": "There must be at most 4 pressure gauges on the gauge panel."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Gösterge panelinde tam olarak 0 manometre bulunmalıdır.",
+      "en": "There must be exactly 0 pressure gauges on the gauge panel."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Tezgâhta görünür yağ veya kir bulunmamalıdır.",
+      "en": "No visible oil or dirt may be present on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "mnt_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Hidrolik bakım istasyonu",
+      "en": "Hydraulic maintenance station"
+    },
+    "original_text": {
+      "tr": "Mengene tezgâhta olmalıdır.",
+      "en": "The vise must be on the workbench."
+    }
+  }
+]

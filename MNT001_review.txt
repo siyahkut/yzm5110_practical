@@ -1,0 +1,1 @@
+Pilot only. All rows train, one scene family. Labels are visual review drafts; owner must confirm. Walkway coverage incomplete except visible obstruction V04. V06 cropped hammer identity uncertain. Images generated jointly, not exact controlled edits. No original prompt or seed available.

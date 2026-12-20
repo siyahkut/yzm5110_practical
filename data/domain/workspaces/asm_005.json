@@ -1,0 +1,150 @@
+{
+  "workspace_id": "asm_005",
+  "name": {
+    "tr": "Elektrik panosu montaj tezgâhı",
+    "en": "Electrical cabinet assembly bench"
+  },
+  "workspace_type": "assembly",
+  "production_type": "electrical_cabinet_assembly",
+  "revision": "1",
+  "description": {
+    "tr": "Elektrik panosu montaj tezgâhı",
+    "en": "Electrical cabinet assembly bench"
+  },
+  "equipment": [
+    {
+      "equipment_id": "blue_bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      }
+    },
+    {
+      "equipment_id": "multimeter",
+      "name": {
+        "tr": "multimetre",
+        "en": "multimeter"
+      },
+      "description": {
+        "tr": "multimetre",
+        "en": "multimeter"
+      }
+    },
+    {
+      "equipment_id": "wire_stripper",
+      "name": {
+        "tr": "kablo soyucu",
+        "en": "wire stripper"
+      },
+      "description": {
+        "tr": "kablo soyucu",
+        "en": "wire stripper"
+      }
+    },
+    {
+      "equipment_id": "cutter",
+      "name": {
+        "tr": "kablo kesici",
+        "en": "cable cutter"
+      },
+      "description": {
+        "tr": "kablo kesici",
+        "en": "cable cutter"
+      }
+    },
+    {
+      "equipment_id": "screwdriver",
+      "name": {
+        "tr": "izole tornavida",
+        "en": "insulated screwdriver"
+      },
+      "description": {
+        "tr": "izole tornavida",
+        "en": "insulated screwdriver"
+      }
+    },
+    {
+      "equipment_id": "cable_spool",
+      "name": {
+        "tr": "kablo makarası",
+        "en": "cable spool"
+      },
+      "description": {
+        "tr": "kablo makarası",
+        "en": "cable spool"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "right_stack",
+      "name": {
+        "tr": "Sağ panonun dikey kutu sırasında",
+        "en": "in the vertical bin column on the right board"
+      },
+      "description": {
+        "tr": "Sağ panonun dikey kutu sırasında",
+        "en": "in the vertical bin column on the right board"
+      }
+    },
+    {
+      "zone_id": "meter_slot",
+      "name": {
+        "tr": "MULTIMETER işaretli tezgâh alanında",
+        "en": "in the marked MULTIMETER bench slot"
+      },
+      "description": {
+        "tr": "MULTIMETER işaretli tezgâh alanında",
+        "en": "in the marked MULTIMETER bench slot"
+      }
+    },
+    {
+      "zone_id": "stripper_slot",
+      "name": {
+        "tr": "WIRE STRIPPER işaretli tezgâh alanında",
+        "en": "in the marked WIRE STRIPPER bench slot"
+      },
+      "description": {
+        "tr": "WIRE STRIPPER işaretli tezgâh alanında",
+        "en": "in the marked WIRE STRIPPER bench slot"
+      }
+    },
+    {
+      "zone_id": "cutters_slot",
+      "name": {
+        "tr": "Sağ panonun CABLE CUTTERS işaretli alanında",
+        "en": "in the marked CABLE CUTTERS slot on the right board"
+      },
+      "description": {
+        "tr": "Sağ panonun CABLE CUTTERS işaretli alanında",
+        "en": "in the marked CABLE CUTTERS slot on the right board"
+      }
+    },
+    {
+      "zone_id": "cabinet",
+      "name": {
+        "tr": "Açık elektrik panosunun iç kısmında",
+        "en": "inside the open electrical cabinet"
+      },
+      "description": {
+        "tr": "Açık elektrik panosunun iç kısmında",
+        "en": "inside the open electrical cabinet"
+      }
+    },
+    {
+      "zone_id": "left_surface",
+      "name": {
+        "tr": "Tezgâhın sol çalışma yüzeyinde",
+        "en": "on the left work surface"
+      },
+      "description": {
+        "tr": "Tezgâhın sol çalışma yüzeyinde",
+        "en": "on the left work surface"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "annotations": "data/annotations/maintenance_cnc_assembly_welding_all.jsonl",
+  "comparison": "results/comparisons/natural_seed42"
+}

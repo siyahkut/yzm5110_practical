@@ -1,0 +1,93 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "cnc_005",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC dik işleme merkezi",
+      "en": "Vertical CNC machining center"
+    },
+    "original_text": {
+      "tr": "Mengene, makine tablası bölgesinde olmalıdır.",
+      "en": "The vise must be in the machine table."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "cnc_005",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC dik işleme merkezi",
+      "en": "Vertical CNC machining center"
+    },
+    "original_text": {
+      "tr": "Kumpas, takım arabası üst rafı bölgesinde olmalıdır.",
+      "en": "The caliper must be in the tool trolley top shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "cnc_005",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC dik işleme merkezi",
+      "en": "Vertical CNC machining center"
+    },
+    "original_text": {
+      "tr": "Mikrometre, mikrometre kutusu bölgesinde olmalıdır.",
+      "en": "The micrometer must be in the micrometer case."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "cnc_005",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC dik işleme merkezi",
+      "en": "Vertical CNC machining center"
+    },
+    "original_text": {
+      "tr": "Takım arabası üst rafı alanında en az 1 kumpas bulunmalıdır.",
+      "en": "The tool trolley top shelf must contain at least 1 calipers."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "cnc_005",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC dik işleme merkezi",
+      "en": "Vertical CNC machining center"
+    },
+    "original_text": {
+      "tr": "Takım arabası üst rafı alanında tam olarak 0 kumpas bulunmalıdır.",
+      "en": "The tool trolley top shelf must contain exactly 0 calipers."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "cnc_005",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC dik işleme merkezi",
+      "en": "Vertical CNC machining center"
+    },
+    "original_text": {
+      "tr": "Takım arabası üst rafı alanında en az 2 kumpas bulunmalıdır.",
+      "en": "The tool trolley top shelf must contain at least 2 calipers."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "cnc_005",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC dik işleme merkezi",
+      "en": "Vertical CNC machining center"
+    },
+    "original_text": {
+      "tr": "Makine tablasında görünür metal talaşı bulunmamalıdır.",
+      "en": "The machine table must be free of visible metal chips."
+    }
+  }
+]

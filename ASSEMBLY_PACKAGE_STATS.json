@@ -1,0 +1,44 @@
+{
+  "assembly": {
+    "records": 240,
+    "images": 12,
+    "scenes": 6,
+    "compliant": 102,
+    "noncompliant": 110,
+    "insufficient": 28
+  },
+  "combined": {
+    "records": 728,
+    "images": 40,
+    "scenes": 18,
+    "compliant": 298,
+    "noncompliant": 260,
+    "insufficient": 170
+  },
+  "splits": {
+    "train": {
+      "records": 524,
+      "images": 28,
+      "scenes": 12,
+      "compliant": 212,
+      "noncompliant": 196,
+      "insufficient": 116
+    },
+    "val": {
+      "records": 104,
+      "images": 6,
+      "scenes": 3,
+      "compliant": 44,
+      "noncompliant": 32,
+      "insufficient": 28
+    },
+    "test": {
+      "records": 100,
+      "images": 6,
+      "scenes": 3,
+      "compliant": 42,
+      "noncompliant": 32,
+      "insufficient": 26
+    }
+  }
+}

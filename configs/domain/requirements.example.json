@@ -1,0 +1,57 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "subject": "screwdriver",
+    "predicate": "quantity",
+    "operator": "eq",
+    "value": 2,
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâhta iki tornavida bulunmalıdır.",
+      "en": "There must be exactly two screwdrivers on the workbench."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S2.01",
+    "instruction_id": "WI-01",
+    "subject": "hammer",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "tool_board",
+    "text": {
+      "tr": "Çekiç takım panosunda olmalıdır.",
+      "en": "The hammer must be on the tool board."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S2.02",
+    "instruction_id": "WI-01",
+    "predicate": "passageway",
+    "operator": "is_clear",
+    "zone": "marked_walkway",
+    "text": {
+      "tr": "Operatör geçiş alanı boş bırakılmalıdır.",
+      "en": "The operator walkway must be kept clear."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S3.01",
+    "instruction_id": "WI-01",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "workbench",
+    "text": {
+      "tr": "Tezgâh yüzeyinde görünür yağ ve kir bulunmamalıdır.",
+      "en": "There must be no visible oil or dirt on the workbench surface."
+    },
+    "applicable": true
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde tam olarak 2 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be exactly 2 handheld angle grinders on the main workbench surface."
+    },
+    "applicable": true,
+    "subject": "grinder",
+    "value": 2
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde en fazla 1 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be at most 1 handheld angle grinder on the main workbench surface."
+    },
+    "applicable": true,
+    "subject": "grinder",
+    "value": 1
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "tool_slot",
+    "text": {
+      "tr": "Tezgâh sol arka kısmındaki sarı takım alanında tam olarak 1 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be exactly 1 handheld angle grinder in the yellow tool zone at the rear left of the bench."
+    },
+    "applicable": true,
+    "subject": "grinder",
+    "value": 1
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "tool_slot",
+    "text": {
+      "tr": "Tezgâh sol arka kısmındaki sarı takım alanında en az 2 avuç taşlama makinesi bulunmalıdır.",
+      "en": "There must be at least 2 handheld angle grinders in the yellow tool zone at the rear left of the bench."
+    },
+    "applicable": true,
+    "subject": "grinder",
+    "value": 2
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "disc_shelf",
+    "text": {
+      "tr": "Sol duvar rafının alt açık katında tam olarak 1 aşındırıcı taşlama diski bulunmalıdır.",
+      "en": "There must be exactly 1 abrasive grinding disc on the lower open tier of the left wall shelf."
+    },
+    "applicable": true,
+    "subject": "disc",
+    "value": 1
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde en az 2 kaynaklı metal braket bulunmalıdır.",
+      "en": "There must be at least 2 welded metal brackets on the main workbench surface."
+    },
+    "applicable": true,
+    "subject": "bracket",
+    "value": 2
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde en fazla 1 kaynaklı metal braket bulunmalıdır.",
+      "en": "There must be at most 1 welded metal bracket on the main workbench surface."
+    },
+    "applicable": true,
+    "subject": "bracket",
+    "value": 1
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S3.01",
+    "instruction_id": "WI-08",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "right_corner",
+    "text": {
+      "tr": "Tezgâhın sağ arka kenarında görünür metal talaşı ve taşlama artığı bulunmamalıdır.",
+      "en": "The rear-right edge of the workbench must be free of visible metal chips and grinding debris."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S3.01",
+    "instruction_id": "WI-09",
+    "predicate": "cleanliness",
+    "operator": "is_clean",
+    "zone": "surface",
+    "text": {
+      "tr": "Ana çalışma tezgâhı yüzeyinde görünür metal talaşı veya taşlama artığı bulunmamalıdır.",
+      "en": "The main workbench surface must be free of visible metal chips or grinding debris."
+    },
+    "applicable": true
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S1.03",
+    "instruction_id": "WI-10",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "below",
+    "text": {
+      "tr": "Tezgâh altındaki görünür depolama alanında en az 1 mavi hurda kutusu bulunmalıdır.",
+      "en": "There must be at least 1 blue scrap bin in the visible storage area below the bench."
+    },
+    "applicable": true,
+    "subject": "bin",
+    "value": 1
+  }
+]

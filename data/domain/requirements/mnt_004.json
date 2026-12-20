@@ -1,0 +1,121 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Üst takım tablasında en az 1 matkap bulunmalıdır.",
+      "en": "There must be at least 1 drills in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "drill",
+    "value": 1
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Üst takım tablasında en fazla 0 matkap bulunmalıdır.",
+      "en": "There must be at most 0 drills in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "drill",
+    "value": 0
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S1.03",
+    "instruction_id": "WI-03",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Üst takım tablasında tam olarak 1 matkap bulunmalıdır.",
+      "en": "There must be exactly 1 drills in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "drill",
+    "value": 1
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S1.03",
+    "instruction_id": "WI-04",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Üst takım tablasında en az 2 matkap bulunmalıdır.",
+      "en": "There must be at least 2 drills in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "drill",
+    "value": 2
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Üst takım tablasında en fazla 2 matkap bulunmalıdır.",
+      "en": "There must be at most 2 drills in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "drill",
+    "value": 2
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Üst takım tablasında en az 1 şerit metre bulunmalıdır.",
+      "en": "There must be at least 1 tape measures in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "tape_measure",
+    "value": 1
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S1.03",
+    "instruction_id": "WI-07",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Üst takım tablasında en fazla 0 şerit metre bulunmalıdır.",
+      "en": "There must be at most 0 tape measures in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "tape_measure",
+    "value": 0
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S2.01",
+    "instruction_id": "WI-08",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "top_tray",
+    "text": {
+      "tr": "Matkap üst takım tablasında olmalıdır.",
+      "en": "The drill must be in the top tool tray."
+    },
+    "applicable": true,
+    "subject": "drill"
+  }
+]

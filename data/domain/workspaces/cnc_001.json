@@ -1,0 +1,95 @@
+{
+  "workspace_id": "cnc_001",
+  "name": {
+    "tr": "CNC torna istasyonu",
+    "en": "CNC lathe station"
+  },
+  "workspace_type": "cnc",
+  "production_type": "cnc_machining",
+  "revision": "1",
+  "description": {
+    "tr": "CNC torna istasyonu",
+    "en": "CNC lathe station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "shaft",
+      "name": {
+        "tr": "Silindirik iş parçası",
+        "en": "Cylindrical workpiece"
+      },
+      "description": {
+        "tr": "Silindirik iş parçası",
+        "en": "Cylindrical workpiece"
+      }
+    },
+    {
+      "equipment_id": "caliper",
+      "name": {
+        "tr": "Dijital kumpas",
+        "en": "Digital caliper"
+      },
+      "description": {
+        "tr": "Dijital kumpas",
+        "en": "Digital caliper"
+      }
+    },
+    {
+      "equipment_id": "chip_bin",
+      "name": {
+        "tr": "Talaş kutusu",
+        "en": "Chip bin"
+      },
+      "description": {
+        "tr": "Talaş kutusu",
+        "en": "Chip bin"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "parts_mat",
+      "name": {
+        "tr": "Parça matı",
+        "en": "Parts mat"
+      },
+      "description": {
+        "tr": "Parça matı",
+        "en": "Parts mat"
+      }
+    },
+    {
+      "zone_id": "workbench",
+      "name": {
+        "tr": "Tezgâh yüzeyi",
+        "en": "Workbench surface"
+      },
+      "description": {
+        "tr": "Tezgâh yüzeyi",
+        "en": "Workbench surface"
+      }
+    },
+    {
+      "zone_id": "left_floor",
+      "name": {
+        "tr": "Sol zemin alanı",
+        "en": "Left floor area"
+      },
+      "description": {
+        "tr": "Sol zemin alanı",
+        "en": "Left floor area"
+      }
+    },
+    {
+      "zone_id": "blue_bin",
+      "name": {
+        "tr": "Mavi talaş arabası",
+        "en": "Blue chip trolley"
+      },
+      "description": {
+        "tr": "Mavi talaş arabası",
+        "en": "Blue chip trolley"
+      }
+    }
+  ]
+}

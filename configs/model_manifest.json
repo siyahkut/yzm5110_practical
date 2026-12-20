@@ -1,0 +1,29 @@
+{
+  "dinov3-vitb16": {
+    "path": "models/pretrained/dinov3-vitb16",
+    "available": true,
+    "files": {
+      "config.json": {
+        "bytes": 744,
+        "sha256": "3c9cc418f4622fd6d5587fd142b6f3cba0ba6a69f67ced907d8b7f26118451ec"
+      },
+      "preprocessor_config.json": {
+        "bytes": 585,
+        "sha256": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+      },
+      "model.safetensors": {
+        "bytes": 342662192,
+        "sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b"
+      }
+    },
+    "revision": "5931719e67bbdb9737e363e781fb0c67687896bc"
+  },
+  "bge-m3": {
+    "path": "models/pretrained/bge-m3",
+    "available": false
+  },
+  "dinov2-registers-base": {
+    "path": "models/pretrained/dinov2-registers-base",
+    "available": false
+  }
+}

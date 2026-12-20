@@ -1,0 +1,93 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "cnc_006",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC takım arabası",
+      "en": "CNC tool trolley"
+    },
+    "original_text": {
+      "tr": "Arka takım tutucu sırası alanında tam olarak 7 takım tutucu bulunmalıdır.",
+      "en": "The rear tool holder row must contain exactly 7 tool holders."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "cnc_006",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC takım arabası",
+      "en": "CNC tool trolley"
+    },
+    "original_text": {
+      "tr": "Arka takım tutucu sırası alanında en az 2 takım tutucu bulunmalıdır.",
+      "en": "The rear tool holder row must contain at least 2 tool holders."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "cnc_006",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC takım arabası",
+      "en": "CNC tool trolley"
+    },
+    "original_text": {
+      "tr": "Arka takım tutucu sırası alanında en fazla 1 takım tutucu bulunmalıdır.",
+      "en": "The rear tool holder row must contain at most 1 tool holders."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "cnc_006",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC takım arabası",
+      "en": "CNC tool trolley"
+    },
+    "original_text": {
+      "tr": "Arka takım tutucu sırası alanında en fazla 7 takım tutucu bulunmalıdır.",
+      "en": "The rear tool holder row must contain at most 7 tool holders."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "cnc_006",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC takım arabası",
+      "en": "CNC tool trolley"
+    },
+    "original_text": {
+      "tr": "Arka takım tutucu sırası alanında tam olarak 5 takım tutucu bulunmalıdır.",
+      "en": "The rear tool holder row must contain exactly 5 tool holders."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "cnc_006",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC takım arabası",
+      "en": "CNC tool trolley"
+    },
+    "original_text": {
+      "tr": "Dijital kumpas, mavi bez bölgesinde olmalıdır.",
+      "en": "The digital caliper must be in the blue cloth."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "cnc_006",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC takım arabası",
+      "en": "CNC tool trolley"
+    },
+    "original_text": {
+      "tr": "İşlenmiş metal parça, orta tabla bölmesi bölgesinde olmalıdır.",
+      "en": "The machined metal part must be in the central tray compartment."
+    }
+  }
+]

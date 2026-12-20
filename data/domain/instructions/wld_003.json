@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde en az 2 fikstür bulunmalıdır.",
+      "en": "There must be at least 2 fixtures on the side workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde en fazla 1 fikstür bulunmalıdır.",
+      "en": "There must be at most 1 fixture on the side workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhta pense için sarı işaretli alanda pense bulunmalıdır.",
+      "en": "The pair of pliers must be in the yellow-marked pliers slot on the side bench."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhta pense için sarı işaretli alanda tam olarak 0 pense bulunmalıdır.",
+      "en": "There must be exactly 0 pairs of pliers in the yellow-marked pliers slot on the side bench."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhta pense için sarı işaretli alanda tam olarak 1 pense bulunmalıdır.",
+      "en": "There must be exactly 1 pair of pliers in the yellow-marked pliers slot on the side bench."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde pense bulunmalıdır.",
+      "en": "The pair of pliers must be on the side workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhın alt rafında en az 1 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 1 blue component bin on the lower shelf of the side bench."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhın alt rafında en fazla 0 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 0 blue component bins on the lower shelf of the side bench."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Makinenin solundaki sarı işaretli kutu alanında tam olarak 1 yeşil malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 1 green component bin in the yellow-marked bin area to the left of the machine."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "wld_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Direnç punta kaynak istasyonu",
+      "en": "Resistance spot welding station"
+    },
+    "original_text": {
+      "tr": "Yan tezgâhın çalışma yüzeyinde en az 3 düz sac parça bulunmalıdır.",
+      "en": "There must be at least 3 flat sheet-metal pieces on the side workbench surface."
+    }
+  }
+]

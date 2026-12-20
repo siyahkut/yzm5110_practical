@@ -1,0 +1,117 @@
+{
+  "workspace_id": "wld_005",
+  "name": {
+    "tr": "Robotik ark kaynak hücresi",
+    "en": "Robotic arc welding cell"
+  },
+  "workspace_type": "welding",
+  "production_type": "robotic_arc_welding",
+  "revision": "1",
+  "description": {
+    "tr": "Robotik ark kaynak hücresi",
+    "en": "Robotic arc welding cell"
+  },
+  "equipment": [
+    {
+      "equipment_id": "bin",
+      "name": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      },
+      "description": {
+        "tr": "mavi malzeme kutusu",
+        "en": "blue component bin"
+      }
+    },
+    {
+      "equipment_id": "rack",
+      "name": {
+        "tr": "metal parça rafı",
+        "en": "metal parts rack"
+      },
+      "description": {
+        "tr": "metal parça rafı",
+        "en": "metal parts rack"
+      }
+    },
+    {
+      "equipment_id": "trolley",
+      "name": {
+        "tr": "platform arabası",
+        "en": "platform trolley"
+      },
+      "description": {
+        "tr": "platform arabası",
+        "en": "platform trolley"
+      }
+    },
+    {
+      "equipment_id": "robot",
+      "name": {
+        "tr": "endüstriyel robot",
+        "en": "industrial robot"
+      },
+      "description": {
+        "tr": "endüstriyel robot",
+        "en": "industrial robot"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "left_rack",
+      "name": {
+        "tr": "Hücrenin solundaki parça rafının üst katında",
+        "en": "on the top tier of the left parts rack"
+      },
+      "description": {
+        "tr": "Hücrenin solundaki parça rafının üst katında",
+        "en": "on the top tier of the left parts rack"
+      }
+    },
+    {
+      "zone_id": "right_rack",
+      "name": {
+        "tr": "Hücrenin sağındaki parça rafının üst katında",
+        "en": "on the top tier of the right parts rack"
+      },
+      "description": {
+        "tr": "Hücrenin sağındaki parça rafının üst katında",
+        "en": "on the top tier of the right parts rack"
+      }
+    },
+    {
+      "zone_id": "front_racks",
+      "name": {
+        "tr": "Hücrenin önündeki sol ve sağ parça raflarında",
+        "en": "on the left and right parts racks in front of the cell"
+      },
+      "description": {
+        "tr": "Hücrenin önündeki sol ve sağ parça raflarında",
+        "en": "on the left and right parts racks in front of the cell"
+      }
+    },
+    {
+      "zone_id": "walkway",
+      "name": {
+        "tr": "Hücrenin önündeki sarı yaya geçiş şeridinde",
+        "en": "in the yellow pedestrian walkway in front of the cell"
+      },
+      "description": {
+        "tr": "Hücrenin önündeki sarı yaya geçiş şeridinde",
+        "en": "in the yellow pedestrian walkway in front of the cell"
+      }
+    },
+    {
+      "zone_id": "cell",
+      "name": {
+        "tr": "Sarı çerçeveli robot hücresinin içinde",
+        "en": "inside the yellow-framed robotic cell"
+      },
+      "description": {
+        "tr": "Sarı çerçeveli robot hücresinin içinde",
+        "en": "inside the yellow-framed robotic cell"
+      }
+    }
+  ]
+}

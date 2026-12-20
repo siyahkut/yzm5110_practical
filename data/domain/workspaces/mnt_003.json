@@ -1,0 +1,62 @@
+{
+  "workspace_id": "mnt_003",
+  "name": {
+    "tr": "Hidrolik bakım istasyonu",
+    "en": "Hydraulic maintenance station"
+  },
+  "workspace_type": "maintenance",
+  "production_type": "industrial_maintenance",
+  "revision": "1",
+  "description": {
+    "tr": "Hidrolik bakım istasyonu",
+    "en": "Hydraulic maintenance station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "pressure_gauge",
+      "name": {
+        "tr": "Manometre",
+        "en": "Pressure gauge"
+      },
+      "description": {
+        "tr": "Manometre",
+        "en": "Pressure gauge"
+      }
+    },
+    {
+      "equipment_id": "vise",
+      "name": {
+        "tr": "Mengene",
+        "en": "Vise"
+      },
+      "description": {
+        "tr": "Mengene",
+        "en": "Vise"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "gauge_panel",
+      "name": {
+        "tr": "Metal gösterge paneli",
+        "en": "Metal gauge panel"
+      },
+      "description": {
+        "tr": "Metal gösterge paneli",
+        "en": "Metal gauge panel"
+      }
+    },
+    {
+      "zone_id": "workbench",
+      "name": {
+        "tr": "Tezgâh",
+        "en": "Workbench"
+      },
+      "description": {
+        "tr": "Tezgâh",
+        "en": "Workbench"
+      }
+    }
+  ]
+}

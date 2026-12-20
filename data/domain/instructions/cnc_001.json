@@ -1,0 +1,93 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "cnc_001",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC torna istasyonu",
+      "en": "CNC lathe station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında tam olarak 3 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain exactly 3 cylindrical workpieces."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "cnc_001",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC torna istasyonu",
+      "en": "CNC lathe station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında tam olarak 2 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain exactly 2 cylindrical workpieces."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "cnc_001",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC torna istasyonu",
+      "en": "CNC lathe station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında en az 2 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain at least 2 cylindrical workpieces."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "cnc_001",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC torna istasyonu",
+      "en": "CNC lathe station"
+    },
+    "original_text": {
+      "tr": "Parça matı alanında en fazla 1 silindirik iş parçası bulunmalıdır.",
+      "en": "The parts mat must contain at most 1 cylindrical workpieces."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "cnc_001",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC torna istasyonu",
+      "en": "CNC lathe station"
+    },
+    "original_text": {
+      "tr": "Dijital kumpas, tezgâh yüzeyi bölgesinde olmalıdır.",
+      "en": "The digital caliper must be in the workbench surface."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "cnc_001",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC torna istasyonu",
+      "en": "CNC lathe station"
+    },
+    "original_text": {
+      "tr": "Talaş kutusu, sol zemin alanı bölgesinde olmalıdır.",
+      "en": "The chip bin must be in the left floor area."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "cnc_001",
+    "revision": "1",
+    "operation": {
+      "tr": "CNC torna istasyonu",
+      "en": "CNC lathe station"
+    },
+    "original_text": {
+      "tr": "Sol zemin alanında görünür metal talaşı bulunmamalıdır.",
+      "en": "The left floor area must be free of visible metal chips."
+    }
+  }
+]

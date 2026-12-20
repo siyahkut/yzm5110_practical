@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.pyc
+results/*
+!results/.gitkeep
+.cache/
+
+models/pretrained/
+models/checkpoints/
+data/features/
+.env
+!results/task_01b_stabilization_report.md

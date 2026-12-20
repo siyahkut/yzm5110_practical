@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın yükseltilmiş kutu rafında tam olarak 5 malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 5 component bins on the main bench raised bin shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın yükseltilmiş kutu rafında en fazla 4 malzeme kutusu bulunmalıdır.",
+      "en": "There must be at most 4 component bins on the main bench raised bin shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın yükseltilmiş kutu rafında tam olarak 2 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be exactly 2 blue component bins on the main bench raised bin shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana tezgâhın yükseltilmiş kutu rafında en az 3 mavi malzeme kutusu bulunmalıdır.",
+      "en": "There must be at least 3 blue component bins on the main bench raised bin shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panoda WRENCH 1 ve WRENCH 2 işaretli alanlarında tam olarak 2 kombine anahtar bulunmalıdır.",
+      "en": "There must be exactly 2 combination wrenches in the WRENCH 1 and WRENCH 2 marked slots on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panoda WRENCH 1 ve WRENCH 2 işaretli alanlarında en fazla 1 kombine anahtar bulunmalıdır.",
+      "en": "There must be at most 1 combination wrench in the WRENCH 1 and WRENCH 2 marked slots on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panoda TORQUE WRENCH işaretli alanda tork anahtarı bulunmalıdır.",
+      "en": "The torque wrench must be in the TORQUE WRENCH marked slot on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "Ana panoda TORQUE WRENCH işaretli alanda tam olarak 0 tork anahtarı bulunmalıdır.",
+      "en": "There must be exactly 0 torque wrenches in the TORQUE WRENCH marked slot on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "FASTENER PREP işaretli yüzey alanında en az 2 cıvata bulunmalıdır.",
+      "en": "There must be at least 2 bolts in the marked FASTENER PREP surface zone."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "asm_003",
+    "revision": "1",
+    "operation": {
+      "tr": "Bağlantı elemanları ve braket montaj tezgâhı",
+      "en": "Fastener and bracket assembly bench"
+    },
+    "original_text": {
+      "tr": "FASTENER PREP işaretli yüzey alanında en fazla 1 cıvata bulunmalıdır.",
+      "en": "There must be at most 1 bolt in the marked FASTENER PREP surface zone."
+    }
+  }
+]

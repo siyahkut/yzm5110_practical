@@ -1,0 +1,149 @@
+[
+  {
+    "requirement_id": "R01",
+    "question_id": "S1.03",
+    "instruction_id": "WI-01",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "front_left",
+    "text": {
+      "tr": "Arabanın ön sol bölmesinde tam olarak 1 pense bulunmalıdır.",
+      "en": "There must be exactly 1 pair of pliers in the front-left compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "pliers",
+    "value": 1
+  },
+  {
+    "requirement_id": "R02",
+    "question_id": "S1.03",
+    "instruction_id": "WI-02",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "front_left",
+    "text": {
+      "tr": "Arabanın ön sol bölmesinde tam olarak 0 pense bulunmalıdır.",
+      "en": "There must be exactly 0 pairs of pliers in the front-left compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "pliers",
+    "value": 0
+  },
+  {
+    "requirement_id": "R03",
+    "question_id": "S2.01",
+    "instruction_id": "WI-03",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "front_left",
+    "text": {
+      "tr": "Arabanın ön sol bölmesinde cırcır anahtarı bulunmalıdır.",
+      "en": "The ratchet handle must be in the front-left compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "ratchet"
+  },
+  {
+    "requirement_id": "R04",
+    "question_id": "S2.01",
+    "instruction_id": "WI-04",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "front_right",
+    "text": {
+      "tr": "Arabanın ön sağ bölmesinde cırcır anahtarı bulunmalıdır.",
+      "en": "The ratchet handle must be in the front-right compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "ratchet"
+  },
+  {
+    "requirement_id": "R05",
+    "question_id": "S1.03",
+    "instruction_id": "WI-05",
+    "predicate": "quantity",
+    "operator": "eq",
+    "zone": "front_right",
+    "text": {
+      "tr": "Arabanın ön sağ bölmesinde tam olarak 1 dijital kumpas bulunmalıdır.",
+      "en": "There must be exactly 1 digital caliper in the front-right compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "caliper",
+    "value": 1
+  },
+  {
+    "requirement_id": "R06",
+    "question_id": "S1.03",
+    "instruction_id": "WI-06",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "front_right",
+    "text": {
+      "tr": "Arabanın ön sağ bölmesinde en fazla 0 dijital kumpas bulunmalıdır.",
+      "en": "There must be at most 0 digital calipers in the front-right compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "caliper",
+    "value": 0
+  },
+  {
+    "requirement_id": "R07",
+    "question_id": "S2.01",
+    "instruction_id": "WI-07",
+    "predicate": "location",
+    "operator": "located_in",
+    "zone": "front_left",
+    "text": {
+      "tr": "Arabanın ön sol bölmesinde dijital kumpas bulunmalıdır.",
+      "en": "The digital caliper must be in the front-left compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "caliper"
+  },
+  {
+    "requirement_id": "R08",
+    "question_id": "S1.03",
+    "instruction_id": "WI-08",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "rear_left",
+    "text": {
+      "tr": "Arabanın arka sol bölmesinde en az 2 metal köşebent bulunmalıdır.",
+      "en": "There must be at least 2 metal angle brackets in the rear-left compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "bracket",
+    "value": 2
+  },
+  {
+    "requirement_id": "R09",
+    "question_id": "S1.03",
+    "instruction_id": "WI-09",
+    "predicate": "quantity",
+    "operator": "gte",
+    "zone": "rear_middle",
+    "text": {
+      "tr": "Arabanın arka orta bölmesinde en az 3 cıvata bulunmalıdır.",
+      "en": "There must be at least 3 bolts in the rear-middle compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "bolt",
+    "value": 3
+  },
+  {
+    "requirement_id": "R10",
+    "question_id": "S1.03",
+    "instruction_id": "WI-10",
+    "predicate": "quantity",
+    "operator": "lte",
+    "zone": "rear_middle",
+    "text": {
+      "tr": "Arabanın arka orta bölmesinde en fazla 2 cıvata bulunmalıdır.",
+      "en": "There must be at most 2 bolts in the rear-middle compartment of the trolley."
+    },
+    "applicable": true,
+    "subject": "bolt",
+    "value": 2
+  }
+]

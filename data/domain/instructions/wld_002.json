@@ -1,0 +1,132 @@
+[
+  {
+    "instruction_id": "WI-01",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Ana panonun üst rafında tam olarak 2 kaynak maskesi bulunmalıdır.",
+      "en": "There must be exactly 2 welding helmets on the upper shelf of the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-02",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Ana panonun üst rafında en fazla 1 kaynak maskesi bulunmalıdır.",
+      "en": "There must be at most 1 welding helmet on the upper shelf of the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-03",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Ana panonun üst rafında en az 3 kaynak maskesi bulunmalıdır.",
+      "en": "There must be at least 3 welding helmets on the upper shelf of the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-04",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Alt duvar rafındaki sarı işaretli alanda en az 1 kaynak eldiveni bulunmalıdır.",
+      "en": "There must be at least 1 welding glove in the yellow-marked zone on the lower wall shelf."
+    }
+  },
+  {
+    "instruction_id": "WI-05",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Ana panoda torç tutucusunda TIG kaynak torcu bulunmalıdır.",
+      "en": "The TIG welding torch must be in the torch holder on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-06",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Ana panoda torç tutucusunda tam olarak 0 TIG kaynak torcu bulunmalıdır.",
+      "en": "There must be exactly 0 TIG welding torchs in the torch holder on the main board."
+    }
+  },
+  {
+    "instruction_id": "WI-07",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Tezgâh üzerindeki metal tepside tam olarak 3 metal boru bulunmalıdır.",
+      "en": "There must be exactly 3 metal tubes in the metal tray on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-08",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Tezgâh üzerindeki metal tepside en fazla 2 metal boru bulunmalıdır.",
+      "en": "There must be at most 2 metal tubes in the metal tray on the workbench."
+    }
+  },
+  {
+    "instruction_id": "WI-09",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Ana tezgâh üst yüzeyinde (tepsi dahil) tam olarak 4 metal boru bulunmalıdır.",
+      "en": "There must be exactly 4 metal tubes on the main table top (including the tray)."
+    }
+  },
+  {
+    "instruction_id": "WI-10",
+    "workspace_id": "wld_002",
+    "revision": "1",
+    "operation": {
+      "tr": "TIG paslanmaz çelik kaynak istasyonu",
+      "en": "Stainless steel TIG welding station"
+    },
+    "original_text": {
+      "tr": "Ana tezgâh üst yüzeyinde görünür metal talaşı veya taşlama artığı bulunmamalıdır.",
+      "en": "The main table top must be free of visible metal chips or grinding debris."
+    }
+  }
+]

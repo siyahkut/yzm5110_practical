@@ -1,0 +1,45 @@
+{
+  "workspace_id": "maintenance_001",
+  "workspace_type": "maintenance",
+  "revision": "1",
+  "requirements": {
+    "allowed_items": [
+      "hammer",
+      "screwdriver",
+      "pliers"
+    ],
+    "required_items": [
+      "hammer",
+      "screwdriver"
+    ],
+    "quantity_limits": [
+      {
+        "object": "screwdriver",
+        "min": 2,
+        "max": 2,
+        "zone": "workbench"
+      }
+    ],
+    "placement_rules": [
+      {
+        "object": "hammer",
+        "zone": "tool_board"
+      }
+    ],
+    "passageways": [
+      "marked_walkway"
+    ],
+    "clean_surfaces": [
+      "workbench"
+    ],
+    "waste_zones": [
+      "waste_bin"
+    ],
+    "visual_markings": [
+      "tool_board_labels"
+    ],
+    "layout_rules": [
+      "Tools must be stored in designated zones."
+    ]
+  }
+}

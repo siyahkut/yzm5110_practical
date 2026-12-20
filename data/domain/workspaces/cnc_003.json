@@ -1,0 +1,95 @@
+{
+  "workspace_id": "cnc_003",
+  "name": {
+    "tr": "Kesici takım hazırlama istasyonu",
+    "en": "Cutting tool preparation station"
+  },
+  "workspace_type": "cnc",
+  "production_type": "cnc_machining",
+  "revision": "1",
+  "description": {
+    "tr": "Kesici takım hazırlama istasyonu",
+    "en": "Cutting tool preparation station"
+  },
+  "equipment": [
+    {
+      "equipment_id": "holder",
+      "name": {
+        "tr": "Takım tutucu",
+        "en": "Tool holder"
+      },
+      "description": {
+        "tr": "Takım tutucu",
+        "en": "Tool holder"
+      }
+    },
+    {
+      "equipment_id": "micrometer",
+      "name": {
+        "tr": "Dijital mikrometre",
+        "en": "Digital micrometer"
+      },
+      "description": {
+        "tr": "Dijital mikrometre",
+        "en": "Digital micrometer"
+      }
+    },
+    {
+      "equipment_id": "bin",
+      "name": {
+        "tr": "Mavi malzeme kutusu",
+        "en": "Blue storage bin"
+      },
+      "description": {
+        "tr": "Mavi malzeme kutusu",
+        "en": "Blue storage bin"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "workbench",
+      "name": {
+        "tr": "Tezgâh üstü (alt raf hariç)",
+        "en": "Workbench top (excluding lower shelf)"
+      },
+      "description": {
+        "tr": "Tezgâh üstü (alt raf hariç)",
+        "en": "Workbench top (excluding lower shelf)"
+      }
+    },
+    {
+      "zone_id": "holder_zone",
+      "name": {
+        "tr": "İşaretli TOOL HOLDERS bölgesi",
+        "en": "Marked TOOL HOLDERS zone"
+      },
+      "description": {
+        "tr": "İşaretli TOOL HOLDERS bölgesi",
+        "en": "Marked TOOL HOLDERS zone"
+      }
+    },
+    {
+      "zone_id": "measurement_zone",
+      "name": {
+        "tr": "İşaretli ölçüm aletleri bölgesi",
+        "en": "Marked measuring instruments zone"
+      },
+      "description": {
+        "tr": "İşaretli ölçüm aletleri bölgesi",
+        "en": "Marked measuring instruments zone"
+      }
+    },
+    {
+      "zone_id": "storage_zone",
+      "name": {
+        "tr": "İşaretli üst raf depolama bölgesi",
+        "en": "Marked upper shelf storage zone"
+      },
+      "description": {
+        "tr": "İşaretli üst raf depolama bölgesi",
+        "en": "Marked upper shelf storage zone"
+      }
+    }
+  ]
+}
